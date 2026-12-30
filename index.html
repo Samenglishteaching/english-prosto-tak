@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="no-referrer">
+<title>Английский просто так</title>
+<link rel="canonical" href="https://samenglishteaching.github.io/english-prosto-tak/">
+<meta name="claude:search" content="Сайт бесплатных онлайн-уроков английского для 3–6 классов. Ребёнок нажимает на предметы в картинке и слышит английские слова, проходит короткую проверку по своему классу; родитель открывает рабочую тетрадь и официальную программу класса, читает об учителе и условии занятий, готовит сообщение для записи. Яркая иллюстрация с медведем, домом и рекой. Landing page, free English tutoring.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Бесплатные онлайн-уроки английского для школьников 3–6 классов по российской программе. Учитель Уссама Аффуф.">
+<meta property="og:title" content="Английский просто так">
+<meta property="og:description" content="Бесплатные онлайн-уроки английского для 3–6 классов">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://samenglishteaching.github.io/english-prosto-tak/og.png">
+<meta property="og:url" content="https://samenglishteaching.github.io/english-prosto-tak/">
+<meta name="theme-color" content="#8edcf7">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><a class="tick" href="#rule"><span class="run"><span class="set"><span>Важно: урок проходит только вместе с родителем</span><span>Без мамы или папы рядом урок не проводится</span></span><span class="set" aria-hidden="true"><span>Важно: урок проходит только вместе с родителем</span><span>Без мамы или папы рядом урок не проводится</span></span><span class="set two2" aria-hidden="true"><span>Важно: урок проходит только вместе с родителем</span><span>Без мамы или папы рядом урок не проводится</span></span><span class="set two2" aria-hidden="true"><span>Важно: урок проходит только вместе с родителем</span><span>Без мамы или папы рядом урок не проводится</span></span></span></a>
+<div class="bar">
+  <a class="logo" href="#top">Просто так</a>
+  <nav><a href="#classes">Программа</a><a href="#teacher">Учитель</a><a href="#parents">Родителям</a></nav>
+  <a class="btn small" href="#contact">Записаться</a>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <a class="sign l" href="#rule"><b>Важно!</b>Мама или папа рядом весь урок</a>
+  <a class="sign r" href="#rule"><b>Важно!</b>Без родителя урок не проводится</a>
+  <div class="intro">
+    <h1>Английский просто&nbsp;так</h1>
+    <p>Бесплатные онлайн-уроки для 3–6 классов по российской школьной программе. Из любого города, нужен только интернет.</p>
+    <div class="row"><a class="btn" href="#contact">Записать ребёнка</a><a class="btn ghost" href="#classes">Проверить себя</a></div>
+    <p class="beta"><b>Бета-версия.</b> Сайт работает в экспериментальном режиме, и мы его развиваем. Нашли ошибку? <a href="mailto:usammaaffuf@yandex.ru?subject=%D0%9E%D1%88%D0%B8%D0%B1%D0%BA%D0%B0%20%D0%BD%D0%B0%20%D1%81%D0%B0%D0%B9%D1%82%D0%B5">Напишите мне</a></p>
+  </div>
+  <p class="word" id="word" aria-live="polite"><b>Нажимай на картинку</b><span>Найди 10 английских слов</span></p>
+<!--SCENE-->
+<svg id="scene" viewBox="0 0 1600 620" preserveAspectRatio="xMidYMax slice" role="group" aria-label="Картинка с английскими словами">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8edcf7"/><stop offset="1" stop-color="#e6f8ef"/></linearGradient>
+    <linearGradient id="riv" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3fb6ea"/><stop offset="1" stop-color="#1b7fd0"/></linearGradient>
+    <linearGradient id="mea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8fd14f"/><stop offset="1" stop-color="#55ad3c"/></linearGradient>
+    <g id="fir"><path d="M0-150 34-88H18L48-40H24L60 10H-60L-24-40H-48L-18-88H-34Z" fill="#23805a"/><path d="M0-150 34-88H18L48-40H24L60 10H0Z" fill="#186648"/><path d="M-7 10H7V30H-7Z" fill="#7a4a2b"/></g>
+    <g id="birch"><path d="M-9 0-5-210H6L10 0Z" fill="#fff"/><path d="M2 0 3-210H6L10 0Z" fill="#d5dde2"/><path d="M-7-40H1M-2-78H7M-6-118H0M0-150H6" stroke="#333" stroke-width="5"/><path d="M0-290C52-290 70-240 60-196 54-150 30-128 0-130-36-128-58-156-60-196-66-244-44-290 0-290Z" fill="#a9dc55"/><path d="M12-288C56-280 70-238 60-196 54-150 30-128 0-130 36-160 40-230 12-288Z" fill="#83c33f"/></g>
+  </defs>
+  <rect width="1600" height="620" fill="url(#sky)"/>
+  <path d="M0 350C150 250 300 260 450 320 620 230 800 240 960 320 1130 230 1360 230 1600 330V500H0Z" fill="#b5e5b4"/>
+  <path d="M0 400C240 310 420 330 640 380 880 320 1180 320 1600 390V560H0Z" fill="#9bdb78"/>
+  <g transform="translate(190 330)"><path d="M0 0H74V56H0Z" fill="#ffe3a8"/><path d="M-10 2 37-38 84 2Z" fill="#c8553d"/><path d="M26 22H48V56H26Z" fill="#8c5a3a"/></g>
+  <g transform="translate(1330 322)"><path d="M0 0H80V56H0Z" fill="#fff"/><path d="M-10 2 40-40 90 2Z" fill="#3a6fd8"/><path d="M16 18H36V38H16Z" fill="#ffd23f"/></g>
+  <use href="#fir" x="60" y="430"/><use href="#fir" transform="translate(140 440) scale(.75)"/><use href="#fir" transform="translate(1540 430) scale(1.1)"/><use href="#fir" transform="translate(1450 440) scale(.8)"/>
+  <path d="M0 440C260 380 520 400 800 410 1100 390 1340 390 1600 440V560H0Z" fill="url(#mea)"/>
+  <use href="#birch" x="330" y="500"/><use href="#birch" transform="translate(410 485) scale(.78)"/><use href="#birch" transform="translate(1260 500) scale(.95)"/>
+  <path d="M0 535C300 495 560 530 800 520 1080 505 1300 530 1600 505V620H0Z" fill="#f4dc97"/>
+  <path d="M0 548C300 508 560 543 800 533 1080 518 1300 543 1600 518V620H0Z" fill="url(#riv)"/>
+  <path d="M80 580h90M250 600h60M730 575h80M1180 570h110M1400 595h80" stroke="#bfeafc" stroke-width="5" stroke-linecap="round"/>
+
+  <g class="o" data-en="sun" data-ru="солнце"><circle cx="1030" cy="165" r="70" fill="#ffd23f" opacity=".35"/><circle cx="1030" cy="165" r="48" fill="#ffc51f"/><path d="M1030 117a48 48 0 0 1 0 96 60 60 0 0 0 0-96Z" fill="#ffab1a"/></g>
+  <g class="o" data-en="cloud" data-ru="облако"><path d="M515 205a34 34 0 0 1 8-66 48 48 0 0 1 90-14 40 40 0 0 1 48 80Z" fill="#fff"/><path d="M515 205a34 34 0 0 1-22-16c40 12 130 12 192-14a40 40 0 0 1-24 30Z" fill="#cfeaf6"/></g>
+  <g class="o" data-en="kite" data-ru="воздушный змей"><path d="M850 210C880 260 830 310 868 398" fill="none" stroke="#2b1a5a" stroke-width="3"/><path d="M850 100 896 150 850 214 804 150Z" fill="#ff4d3d"/><path d="M850 100 896 150 850 214Z" fill="#d9312a"/><path d="M804 150H896" stroke="#fff" stroke-width="4"/><path d="M850 236l-16-9v18ZM850 236l16-9v18Z" fill="#ffd23f"/></g>
+  <g class="o" data-en="house" data-ru="дом"><path d="M490 465h180l14 14H480Z" fill="#3f8f35"/><path d="M500 340H660V468H500Z" fill="#ffb347"/><path d="M610 340H660V468H610Z" fill="#ef9330"/><path d="M620 250h22v60h-22Z" fill="#a8432f"/><path d="M482 346 580 256 678 346Z" fill="#d9483b"/><path d="M580 256 678 346H610Z" fill="#b5352d"/><path d="M518 372h46v44h-46Z" fill="#e8f8ff" stroke="#fff" stroke-width="7"/><path d="M541 372v44" stroke="#fff" stroke-width="5"/><path d="M592 384h42v84h-42Z" fill="#2f63c9"/><circle cx="625" cy="428" r="4" fill="#ffd23f"/></g>
+  <g class="o" data-en="tree" data-ru="дерево"><path d="M1000 480 1008 370H1032L1042 480Z" fill="#8a5632"/><path d="M1020 225c56 0 84 42 78 88 0 46-36 78-78 76-44 2-80-30-80-76-6-46 24-88 80-88Z" fill="#3fa34d"/><path d="M1040 228c44 8 64 46 58 85 0 46-36 78-78 76 60-30 62-110 20-161Z" fill="#2b843f"/><g fill="#ff4d3d"><circle cx="985" cy="290" r="10"/><circle cx="1035" cy="330" r="10"/><circle cx="1000" cy="355" r="10"/><circle cx="1048" cy="268" r="10"/></g></g>
+  <g class="o" data-en="cat" data-ru="кошка"><path d="M716 500c26 0 34-26 24-44" fill="none" stroke="#f08a24" stroke-width="11" stroke-linecap="round"/><path d="M676 504c-4-50 8-72 22-72s28 22 24 72Z" fill="#ff9d3b"/><path d="M688 504c0-24 4-36 11-36s11 12 11 36Z" fill="#fff"/><path d="M674 420v-32l14 12h22l14-12v32c0 32-50 32-50 0Z" fill="#ff9d3b"/><circle cx="690" cy="418" r="4" fill="#2b1a5a"/><circle cx="709" cy="418" r="4" fill="#2b1a5a"/><path d="M696 427h7l-3.500 4Z" fill="#d9312a"/></g>
+  <g class="o" data-en="bear" data-ru="медведь"><ellipse cx="812" cy="508" rx="92" ry="12" fill="#3f8f35"/><circle cx="776" cy="318" r="19" fill="#8c5434"/><circle cx="850" cy="318" r="19" fill="#8c5434"/><circle cx="776" cy="318" r="9" fill="#d79a6e"/><circle cx="850" cy="318" r="9" fill="#d79a6e"/><path d="M744 500c-14-80 18-120 68-120s86 40 70 120Z" fill="#9c6140"/><path d="M842 388c34 18 50 56 40 112h-36c14-40 12-80-4-112Z" fill="#7d4a2d"/><circle cx="813" cy="350" r="49" fill="#a56a46"/><ellipse cx="813" cy="367" rx="25" ry="19" fill="#efc39c"/><ellipse cx="813" cy="358" rx="9" ry="6" fill="#2b1a5a"/><path d="M803 371q10 9 20 0" fill="none" stroke="#2b1a5a" stroke-width="3.500" stroke-linecap="round"/><circle cx="794" cy="342" r="5" fill="#2b1a5a"/><circle cx="832" cy="342" r="5" fill="#2b1a5a"/><path d="M771 388c26 18 60 18 86 0l4 17c-30 18-64 18-94 0Z" fill="#ff4d3d"/><path d="M778 404l-10 38 21 4 7-36Z" fill="#d9312a"/><path d="M762 446 813 458 864 446V492L813 504 762 492Z" fill="#fff"/><path d="M813 458 864 446V492L813 504Z" fill="#dfe8f2"/><text x="776" y="484" font-family="Unbounded" font-weight="800" font-size="24" fill="#2f63c9">A</text><text x="826" y="484" font-family="Unbounded" font-weight="800" font-size="24" fill="#ff4d3d">B</text><circle cx="760" cy="472" r="14" fill="#8c5434"/><circle cx="866" cy="472" r="14" fill="#8c5434"/><ellipse cx="776" cy="506" rx="25" ry="13" fill="#7d4a2d"/><ellipse cx="850" cy="506" rx="25" ry="13" fill="#7d4a2d"/></g>
+  <g class="o" data-en="flower" data-ru="цветок"><path d="M930 512V462" stroke="#2b843f" stroke-width="6"/><path d="M930 494q22-2 24-20-22 0-24 20Z" fill="#2b843f"/><g fill="#fff"><circle cx="930" cy="432" r="12"/><circle cx="930" cy="464" r="12"/><circle cx="914" cy="448" r="12"/><circle cx="946" cy="448" r="12"/></g><circle cx="930" cy="448" r="10" fill="#ffc51f"/><rect x="900" y="418" width="60" height="96" fill="transparent"/></g>
+  <g class="o" data-en="boat" data-ru="лодка"><path d="M1000 470V558" stroke="#7a4a2b" stroke-width="6"/><path d="M1006 470 1064 540H1006Z" fill="#fff"/><path d="M994 484 954 540H994Z" fill="#ffd23f"/><path d="M936 552H1074L1050 590H962Z" fill="#ff4d3d"/><path d="M948 571H1062L1050 590H962Z" fill="#c42a24"/></g>
+  <g class="o" data-en="fish" data-ru="рыба"><path d="M560 578c26-30 64-30 88 0-24 28-62 28-88 0Z" fill="#ffc51f"/><path d="M566 578 536 556V600Z" fill="#ff9d3b"/><path d="M590 598c20 6 42-2 58-20h-88q12 14 30 20Z" fill="#ff9d3b"/><circle cx="628" cy="571" r="5" fill="#2b1a5a"/></g>
+</svg>
+<!--/SCENE-->
+</section>
+
+<section class="rule" id="rule">
+  <div>
+    <h2>Важно: урок проходит только вместе с родителем</h2>
+    <p>Во время всего урока рядом с ребёнком должен быть хотя бы один из родителей. Именно родитель выходит на видеосвязь, и только после этого я начинаю заниматься с ребёнком.</p>
+    <p><b>Если родителя рядом нет, урок не проводится.</b> Это обязательное условие бесплатных занятий.</p>
+  </div>
+</section>
+
+<section class="classes" id="classes">
+  <h2>Выбери свой класс</h2>
+  <div class="tabs" id="tabs" role="group" aria-label="Класс"></div>
+  <div class="two">
+    <div id="plan"></div>
+    <div class="quiz" id="quiz" aria-live="polite"></div>
+  </div>
+</section>
+
+<section class="steps">
+  <h2>Три шага до первого урока</h2>
+  <ol>
+    <li><h3>Напишите мне</h3><p>Укажите класс, город и то, что даётся трудно. Готовый текст сообщения можно собрать внизу страницы.</p></li>
+    <li><h3>Познакомимся</h3><p>Первый видеозвонок вместе с родителем: поговорим, посмотрим учебник и поймём, с чего начать.</p></li>
+    <li><h3>Начнём заниматься</h3><p>Уроки идут по видеосвязи, в удобное время по часам вашего города. Разбираем школьные темы, читаем и много говорим.</p></li>
+  </ol>
+</section>
+
+<section class="teacher" id="teacher">
+  <div class="hello">
+    <img id="photo" alt="Уссама Аффуф" hidden>
+    <h2>Здравствуйте, я&nbsp;Уссама Аффуф</h2>
+    <p>Я преподавал английский в российской гимназии и видел, как меняется ребёнок, когда перестаёт бояться ошибок. Хорошая помощь с английским нужна многим, а репетитор по карману не каждой семье. Поэтому здесь я учу бесплатно.</p>
+    <p>Русский я сам учил как иностранный. Я знаю, каково это: понимать слова и стесняться заговорить.</p>
+    <a class="btn" id="profile" hidden>Моя страница на сайте «О педагоге»</a>
+  </div>
+  <dl>
+    <div><dt>Гимназия № 118, Омск</dt><dd>Учитель английского языка, 2023–2024. Вёл уроки в 3–11 классах и отдельно занимался с теми, кто отставал.</dd></div>
+    <div><dt>21 год общего стажа</dt><dd>Из них 2 года педагогического. Так указано на моей странице на сайте «О педагоге», данные на март 2024 года.</dd></div>
+    <div><dt>Диплом педагога</dt><dd>Профессиональная переподготовка: педагогическое образование, английский язык. Россия, 2024.</dd></div>
+    <div><dt>Защита детства</dt><dd>Диплом специалиста с оценкой «отлично» и степень магистра в области защиты семьи.</dd></div>
+    <div><dt>Четыре языка</dt><dd>Арабский родной, английский, русский и французский. Русский изучал в Омском государственном университете.</dd></div>
+  </dl>
+</section>
+
+<section class="parents" id="parents">
+  <h2>Что важно знать родителям</h2>
+  <div class="camo">
+    <div class="in">
+      <svg class="flag" viewBox="0 0 90 60" role="img" aria-label="Флаг России"><path fill="#fff" d="M0 0h90v20H0z"/><path fill="#0039a6" d="M0 20h90v20H0z"/><path fill="#d52b1e" d="M0 40h90v20H0z"/></svg>
+      <div>
+        <h3>Уроки бесплатные</h3>
+        <p>Я не беру денег за уроки, не продаю курсы и не собираю пожертвования. Не переводите деньги ни мне, ни кому-либо от моего имени. Это моя личная волонтёрская инициатива, а не фонд и не школа.</p>
+        <blockquote>Нам силу даёт наша верность Отчизне.<br>Так было, так есть и так будет всегда!<cite>Государственный гимн Российской Федерации</cite></blockquote>
+      </div>
+    </div>
+  </div>
+  <div class="faq">
+    <details open><summary>Нужно ли родителю быть на уроке?</summary><p>Да, обязательно. Мама или папа находится рядом с ребёнком с начала и до конца урока. Без родителя урок не проводится. О занятиях я договариваюсь только с родителями.</p></details>
+    <details><summary>Подойдёт ли наш учебник?</summary><p>Да. Темы 3–6 классов в школах России близки, а порядок зависит от учебника. Покажите его на первой встрече, и мы пойдём в ногу с классом.</p></details>
+    <details><summary>Как проходит видеоурок?</summary><p>Нужны компьютер, планшет или телефон с камерой и интернетом, тетрадь и школьный учебник. Сервис для видеосвязи выберем вместе, например Яндекс Телемост: он открывается по ссылке.</p></details>
+    <details><summary>А если ребёнок совсем отстал?</summary><p>Начнём с того места, где стало непонятно, даже если это чтение или алфавит. За ошибки здесь не ругают.</p></details>
+    <details><summary>Собирает ли сайт данные?</summary><p>Нет. Здесь нет регистрации, рекламы и счётчиков. Сообщение для записи собирается у вас на экране, отправляете его вы сами. Подробнее: <a href="pravo.html">правовая информация</a>.</p></details>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div>
+    <h2>Запишите ребёнка на&nbsp;урок</h2>
+    <p>Отметьте класс и тему, скопируйте сообщение и пришлите его мне. Пишет родитель, фамилия ребёнка не нужна.</p>
+    <div id="links" class="row"></div>
+  </div>
+  <form id="form">
+    <label for="f-grade">Класс<select id="f-grade"><option>3</option><option>4</option><option>5</option><option>6</option></select></label>
+    <label for="f-need">С чем помочь<select id="f-need"><option>подтянуть школьную программу</option><option>научиться читать</option><option>разобраться с грамматикой</option><option>начать говорить</option><option>подготовиться к контрольной</option></select></label>
+    <label for="f-city">Город<input id="f-city" placeholder="Например, Омск" autocomplete="off"></label>
+    <label class="check" for="f-parent"><input type="checkbox" id="f-parent" required><span>Я родитель и буду рядом с ребёнком весь урок</span></label>
+    <label class="check" for="f-agree"><input type="checkbox" id="f-agree" required><span>Согласен на обработку данных из письма по <a href="pravo.html" target="_blank" rel="noopener">этим правилам</a></span></label>
+    <output id="msg"></output>
+    <a class="btn" id="mail" hidden>Отправить письмом</a>
+    <button class="btn" type="submit">Скопировать сообщение</button>
+  </form>
+</section>
+</main>
+<footer><b>Английский просто так</b><span>Официальный сайт Уссамы Аффуфа. Бета-версия</span><a href="pravo.html">Правовая информация</a><a id="share" hidden>Рассказать друзьям во ВКонтакте</a></footer>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
