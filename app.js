@@ -65,7 +65,7 @@ const list = a => '<ul>' + a.map(x => `<li>${x}</li>`).join('') + '</ul>';
 function pick(g) {
   grade = g; n = right = 0;
   $('#tabs').innerHTML = [3, 4, 5, 6].map(i => `<button type="button" data-g="${i}" aria-pressed="${i === g}">${i} <small>класс</small></button>`).join('');
-  $('#plan').innerHTML = `<h3>О чём говорим</h3>${list(G[g].t)}<h3>Какую грамматику разбираем</h3>${list(G[g].g)}<p>Это основные темы класса. Порядок подстроим под ваш учебник.</p><h3>Материалы для занятий</h3><div class="row"><a class="btn" href="tetradi/${g}-klass.html">Рабочая тетрадь, ${g} класс</a><a class="btn ghost" href="pdf/rabochaya-tetrad-${g}-klass.pdf" download>Скачать PDF</a></div><p class="src">Тетрадь бесплатная: шесть тем с упражнениями и ответами. Для учителя и взрослых, которые помогают ребёнку: <a href="programma/${g}-klass.html">официальная программа, ${g} класс</a>.</p>`;
+  $('#plan').innerHTML = `${g === 3 ? '<h3>Новая сказка</h3><p>Помоги медведю найти кошку. Шесть 3D-сцен с английской озвучкой и заданиями по теме There is, there was.</p><div class="row tale"><a class="btn" href="skazka/3-1.html">Открыть сказку</a></div>' : ''}<h3>О чём говорим</h3>${list(G[g].t)}<h3>Какую грамматику разбираем</h3>${list(G[g].g)}<p>Это основные темы класса. Порядок подстроим под ваш учебник.</p><h3>Материалы для занятий</h3><div class="row"><a class="btn" href="tetradi/${g}-klass.html">Рабочая тетрадь, ${g} класс</a><a class="btn ghost" href="pdf/rabochaya-tetrad-${g}-klass.pdf" download>Скачать PDF</a></div><p class="src">Тетрадь бесплатная: шесть тем с упражнениями и ответами. Для учителя и взрослых, которые помогают ребёнку: <a href="programma/${g}-klass.html">официальная программа, ${g} класс</a>.</p>`;
   ask();
 }
 function ask() {

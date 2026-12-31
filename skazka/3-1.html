@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; media-src 'self'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="no-referrer">
+<title>Сказка: The Bear and the Lost Cat, 3 класс</title>
+<link rel="canonical" href="https://samenglishteaching.github.io/english-prosto-tak/skazka/3-1.html">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Бесплатная сказка на английском для 3 класса: There is, there are, there was, there were.">
+<meta name="theme-color" content="#8edcf7">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../fonts.css">
+<link rel="stylesheet" href="skazka.css">
+</head>
+<body>
+<div id="defs" aria-hidden="true"></div>
+<main id="start">
+  <p class="adult">На уроке рядом с ребёнком всегда есть взрослый</p>
+  <div class="table">
+    <div class="book" id="book">
+      <div class="last"><div id="mini"></div></div>
+      <div class="leaf l3"><i class="f"></i><i class="b"></i></div>
+      <div class="leaf l2"><i class="f"></i><i class="b"></i></div>
+      <div class="leaf l1"><i class="f"></i><i class="b"></i></div>
+      <div class="leaf cover"><div class="f"><h1 lang="en">The Bear and the Lost Cat</h1><div id="face"></div><p>Медведь и пропавшая кошка</p><b id="read" hidden>Прочитано</b></div><i class="b"></i></div>
+    </div>
+  </div>
+  <div class="go">
+    <button class="btn" id="open">Открыть книгу</button>
+    <p>3 класс, тема 1: There is, there was. После нажатия включится звук.</p>
+    <p class="links"><button class="link" data-calm aria-pressed="false">Меньше движения</button><a href="../tetradi/3-klass.html">Обычная тетрадь</a><a href="../pdf/rabochaya-tetrad-3-klass.pdf" download>Тетрадь в PDF</a></p>
+  </div>
+</main>
+<main id="world" hidden>
+  <div class="top">
+    <button id="back"><svg viewBox="0 0 24 24"><path d="M3 5q5-2 9 1 4-3 9-1v14q-5-2-9 1-4-3-9-1ZM12 6v14"/></svg>К книге</button>
+    <button id="help" aria-pressed="false"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.500 9.500a2.500 2.500 0 1 1 3.500 2.300q-1 .5-1 1.700M12 16.800v.2"/></svg>Помощь</button>
+    <button id="snd" aria-pressed="true"><svg viewBox="0 0 24 24"><path d="M4 9.500v5h3.500L12 18.500v-13L7.500 9.500ZM15.500 9q2 3 0 6M18 6.500q4 5.500 0 11"/></svg>Звук</button>
+    <button data-calm aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M3 9q3-3 6 0t6 0 6 0M3 15q3-3 6 0t6 0 6 0"/></svg>Меньше движения</button>
+  </div>
+  <div id="stage"><div id="scenes"></div><div id="word" aria-live="polite" hidden></div></div>
+  <div id="panel"><div class="pg"><p id="dots"></p><p id="time"></p></div><div id="step" aria-live="polite"></div></div>
+</main>
+<script src="risunki.js"></script>
+<script src="3-1.js"></script>
+<script src="skazka.js"></script>
+</body>
+</html>

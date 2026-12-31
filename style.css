@@ -87,4 +87,5 @@ blockquote{margin:18px 0 0;font:600 clamp(18px,2vw,23px)/1.4 "Golos Text",sans-s
 @media(max-width:800px){.in{grid-template-columns:1fr}.flag{max-width:130px}}
 .law{max-width:860px;margin:auto}.law h1{margin-bottom:12px}.law h2{margin-top:44px}.law h3{margin-top:26px}
 .intro .beta{font-size:15px;margin:14px auto 0;max-width:60ch}
-.story{text-align:center;background:#e6f8ef}.story p{margin-inline:auto}.story video{display:block;width:100%;max-width:854px;height:auto;margin:0 auto;border-radius:24px;background:#8edcf7}.book div.story{padding:0;margin:0 0 18px;background:none}
+
+.tale{margin-bottom:24px}
