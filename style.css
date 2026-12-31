@@ -64,7 +64,7 @@ footer{background:var(--ink);color:#fff;padding:28px max(5vw,16px);display:flex;
 @media(prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important}.o:hover{transform:none}}
 [hidden]{display:none!important}
 @media(max-width:800px){.word{position:static;transform:none;border-radius:0;box-shadow:none;padding:14px 16px;margin-top:22px}}
-.rule{background:var(--red);color:#fff}.rule>div{max-width:900px}.rule h2{margin-bottom:18px}.rule p{font-size:20px}
+.rule{background:var(--red);color:#fff}.rule>div{max-width:900px}.rule h2{margin-bottom:18px}.rule p{font-size:20px}.rule p.note{font-size:17px;margin-top:14px;padding-left:14px;border-left:3px solid var(--yellow)}
 .src{font-size:15px;margin:12px 0 0}#plan .btn{text-align:center}
 .check{display:flex;gap:12px;align-items:center;min-height:44px;cursor:pointer}.check input{width:26px;height:26px;min-height:0;flex:none;accent-color:var(--red)}
 .tick{display:block;overflow:hidden;background:var(--red);color:#fff;font-weight:700;font-size:18px;line-height:46px;text-decoration:none;white-space:nowrap}

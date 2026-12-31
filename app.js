@@ -65,7 +65,7 @@ const list = a => '<ul>' + a.map(x => `<li>${x}</li>`).join('') + '</ul>';
 function pick(g) {
   grade = g; n = right = 0;
   $('#tabs').innerHTML = [3, 4, 5, 6].map(i => `<button type="button" data-g="${i}" aria-pressed="${i === g}">${i} <small>класс</small></button>`).join('');
-  $('#plan').innerHTML = `<h3>О чём говорим</h3>${list(G[g].t)}<h3>Какую грамматику разбираем</h3>${list(G[g].g)}<p>Это основные темы класса. Порядок подстроим под ваш учебник.</p><h3>Материалы для занятий</h3><div class="row"><a class="btn" href="tetradi/${g}-klass.html">Рабочая тетрадь, ${g} класс</a><a class="btn ghost" href="pdf/rabochaya-tetrad-${g}-klass.pdf" download>Скачать PDF</a></div><p class="src">Тетрадь бесплатная: шесть тем с упражнениями и ответами. Для учителя и родителей: <a href="programma/${g}-klass.html">официальная программа, ${g} класс</a>.</p>`;
+  $('#plan').innerHTML = `<h3>О чём говорим</h3>${list(G[g].t)}<h3>Какую грамматику разбираем</h3>${list(G[g].g)}<p>Это основные темы класса. Порядок подстроим под ваш учебник.</p><h3>Материалы для занятий</h3><div class="row"><a class="btn" href="tetradi/${g}-klass.html">Рабочая тетрадь, ${g} класс</a><a class="btn ghost" href="pdf/rabochaya-tetrad-${g}-klass.pdf" download>Скачать PDF</a></div><p class="src">Тетрадь бесплатная: шесть тем с упражнениями и ответами. Для учителя и взрослых, которые помогают ребёнку: <a href="programma/${g}-klass.html">официальная программа, ${g} класс</a>.</p>`;
   ask();
 }
 function ask() {
@@ -93,7 +93,7 @@ $('#quiz').addEventListener('click', e => {
 
 // Сообщение для записи
 const text = () => { const c = $('#f-city').value.trim();
-  return `Здравствуйте, Уссама! Мой ребёнок учится в ${$('#f-grade').value} классе${c ? `, наш город: ${c}` : ''}. Нам нужно ${$('#f-need').value}. Я буду рядом с ребёнком весь урок. Когда можно познакомиться?`; };
+  return `Здравствуйте, Уссама! Хочу записать на урок ребёнка, ${$('#f-grade').value} класс${c ? `, наш город: ${c}` : ''}. Нужно ${$('#f-need').value}. На уроке рядом с ребёнком всегда будет взрослый. Когда можно познакомиться?`; };
 function msg() {
   $('#msg').textContent = text();
   if (CONTACTS.email) {
