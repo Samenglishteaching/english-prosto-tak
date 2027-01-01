@@ -43,8 +43,8 @@ p{margin:0}button{font:inherit;color:inherit;cursor:pointer}a{color:inherit}
 #world{height:100vh;height:100dvh;display:grid;grid-template:auto 1fr/1fr minmax(330px,27vw);background:var(--ink);overflow:hidden}
 @keyframes show{from{opacity:0}}
 .top{grid-column:1/-1;display:flex;gap:6px;padding:6px max(1.5vw,6px)}
-.top button{display:flex;align-items:center;gap:8px;min-height:48px;padding:4px 16px;border:0;border-radius:24px;background:#3d2a75;color:#fff;font-size:16px;font-weight:600;line-height:1.1}
-.top button:first-child{margin-right:auto}.top button:hover{background:#54409a}
+.top button,.top .hm{display:flex;align-items:center;gap:8px;min-height:48px;padding:4px 16px;border:0;border-radius:24px;background:#3d2a75;color:#fff;font-size:16px;font-weight:600;line-height:1.1}
+.top .hm{text-decoration:none}.top #back{margin-right:auto}.top button:hover,.top .hm:hover{background:#54409a}
 .top [aria-pressed=true]{background:var(--yellow);color:var(--ink)}.top [aria-pressed=true]:hover{background:#ffe07a}
 .top svg,.say svg{width:26px;height:26px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 #stage{position:relative;overflow:hidden;border-radius:0 18px 0 0;background:#1d1142;touch-action:manipulation}
@@ -102,9 +102,9 @@ p{margin:0}button{font:inherit;color:inherit;cursor:pointer}a{color:inherit}
 .stars{display:flex;gap:4px}.stars svg{width:34px;height:34px}
 @media(max-width:899px) and (orientation:portrait){
 #world{grid-template:auto min(118vw,54dvh) 1fr/1fr}
-.top{display:grid;grid-template-columns:repeat(4,1fr);gap:4px}.top button{flex-direction:column;justify-content:center;gap:1px;padding:4px 2px;font-size:13px;min-height:56px;border-radius:14px}.top button:first-child{margin:0}
+.top{display:grid;grid-template-columns:repeat(5,1fr);gap:4px}.top button,.top .hm{flex-direction:column;justify-content:center;gap:1px;padding:4px 2px;font-size:13px;min-height:56px;border-radius:14px}.top #back{margin:0}
 #stage{border-radius:0}#panel{margin:0;border-radius:0;padding:12px 16px 16px}.pg{margin-bottom:8px}#world.fin{grid-template-rows:auto min(92vw,40dvh) 1fr}#step{gap:10px;margin:0}.say p{font-size:20px}}
-@media(max-height:480px) and (orientation:landscape){#panel{padding:10px 14px}.say p{font-size:18px}#step{gap:8px}.top button{min-height:40px}}
+@media(max-height:480px) and (orientation:landscape){#panel{padding:10px 14px}.say p{font-size:18px}#step{gap:8px}.top button,.top .hm{min-height:40px}}
 
 /* меньше движения */
 .calm *,.calm *::before,.calm *::after{animation:none!important;transition:none!important}

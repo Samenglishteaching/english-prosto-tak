@@ -89,3 +89,16 @@ blockquote{margin:18px 0 0;font:600 clamp(18px,2vw,23px)/1.4 "Golos Text",sans-s
 .intro .beta{font-size:15px;margin:14px auto 0;max-width:60ch}
 
 .tale{margin-bottom:24px}
+
+/* шапка разделов и кнопка «Главная» */
+.home{gap:8px;white-space:nowrap}.home svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;margin:0}
+.sub nav{gap:6px}.sub nav{align-items:center}.sub nav span{font-size:15px;margin-right:4px}.sub nav a{padding:8px 14px;border-radius:22px;white-space:nowrap;min-width:40px;text-align:center}.bar .btn.small{margin-top:0;font-size:17px;max-width:none}.sub nav a:hover{background:#fff;text-decoration:none}.sub nav [aria-current]{background:var(--ink);color:#fff}
+@media(max-width:800px){header{position:static}.bar{flex-wrap:wrap;gap:8px 12px}.bar nav{display:flex;order:3;width:100%;gap:2px 18px;overflow-x:auto}.bar nav{scrollbar-width:none}.bar nav a{flex:none;white-space:nowrap;padding:8px 0}.sub nav{gap:2px;justify-content:space-between}.sub nav a{padding:8px 8px;min-width:34px}.sub nav span{display:none}html{scroll-padding-top:12px}}
+/* разделы на главной */
+.parts{background:#fff}.grid4{display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:18px}
+.part{display:flex;flex-direction:column;border-radius:24px;overflow:hidden;text-decoration:none;color:var(--ink);background:var(--sky)}.part>div{padding:22px 24px 26px}.part h3{font-size:22px}.part p{margin:0}.part:hover h3{text-decoration:underline}
+.part img,.part .pics{display:block;width:100%;height:210px;object-fit:cover}.part .pics{display:flex;justify-content:center;align-items:center;gap:10px;padding:0 16px}.part .pics svg{width:30%;max-width:120px}
+.part.p1{background:var(--ink);color:#fff}.part.p2{background:var(--yellow)}.part.p3{background:#a9dc55}.pics.big{font:800 clamp(44px,5vw,66px) Unbounded,sans-serif;gap:18px}
+.grades{display:grid;grid-template-columns:repeat(7,1fr);gap:12px;margin-top:18px}.grades a{display:grid;place-items:center;min-height:76px;border-radius:20px;background:#e4f6fd;font:700 clamp(16px,1.5vw,20px) Unbounded,sans-serif;text-decoration:none;text-align:center}.grades a:hover{background:var(--yellow)}
+.dl{margin:34px 0 0;font-size:22px}.pdfs a{background:var(--yellow);padding:12px 6px}.pdfs a:hover{background:#a9dc55}.pdfs small{font:400 15px "Golos Text",sans-serif}
+@media(max-width:800px){.grid4{grid-template-columns:1fr}.grades{grid-template-columns:1fr 1fr}.grades a:last-child{grid-column:1/-1}}
