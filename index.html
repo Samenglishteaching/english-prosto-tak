@@ -159,17 +159,20 @@
   <form id="form">
     <label for="f-grade">Класс<select id="f-grade"><option>3</option><option>4</option><option>5</option><option>6</option></select></label>
     <label for="f-need">С чем помочь<select id="f-need"><option>подтянуть школьную программу</option><option>научиться читать</option><option>разобраться с грамматикой</option><option>начать говорить</option><option>подготовиться к контрольной</option></select></label>
+    <fieldset class="slots" id="slots" hidden><legend>Удобное время урока (московское)</legend><div class="l"></div><p>Можно отметить несколько. Время закрепляется за вами после моего ответа.</p></fieldset>
     <label for="f-city">Город<input id="f-city" placeholder="Например, Омск" autocomplete="off"></label>
     <label class="check" for="f-parent"><input type="checkbox" id="f-parent" required><span>Я отвечаю за ребёнка, и на уроке рядом с ним всегда будет взрослый</span></label>
     <label class="check" for="f-agree"><input type="checkbox" id="f-agree" required><span>Согласен на обработку данных из письма по <a href="pravo.html" target="_blank" rel="noopener">этим правилам</a></span></label>
     <output id="msg"></output>
     <a class="btn" id="mail" hidden>Отправить письмом</a>
+    <p class="mailhelp">Если почта не открылась, скопируйте сообщение и отправьте его на usammaaffuf@yandex.ru</p>
     <button class="btn" type="submit">Скопировать сообщение</button>
   </form>
 </section>
 </main>
 <footer><b>Английский просто так</b><span>Официальный сайт Уссамы Аффуфа. Бета-версия</span><a href="pravo.html">Правовая информация</a><a id="share" hidden>Рассказать друзьям во ВКонтакте</a></footer>
 <script src="config.js"></script>
+<script src="raspisanie.js"></script>
 <script src="app.js"></script>
 </body>
 </html>

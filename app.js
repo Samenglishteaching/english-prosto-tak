@@ -91,9 +91,27 @@ $('#quiz').addEventListener('click', e => {
   } else pick(grade);
 });
 
+// Расписание из raspisanie.js: показываем только свободное время и только когда запись открыта
+const DAYS = ['понедельник', 'вторник', 'среда', 'четверг', 'пятница', 'суббота', 'воскресенье'];
+const free = typeof LESSONS === 'object' && LESSONS.on ? LESSONS.slots.filter(s => !s.busy) : [];
+function here(s) { // то же время по часам посетителя
+  const m = new Date(Date.now() + 108e5), [h, min] = s.t.split(':');
+  const x = new Date(Date.UTC(m.getUTCFullYear(), m.getUTCMonth(), m.getUTCDate() + (s.d - (m.getUTCDay() || 7) + 7) % 7, h - 3, min));
+  return x.getTimezoneOffset() === -180 ? '' : `у вас ${x.toLocaleString('ru', { weekday: 'short', hour: '2-digit', minute: '2-digit' })}`;
+}
+free.forEach((s, i) => {
+  const l = document.createElement('label'), c = document.createElement('input'), t = document.createElement('span'), z = document.createElement('small');
+  c.type = 'checkbox'; c.value = i; z.textContent = here(s);
+  t.append(`${DAYS[s.d - 1]}, ${s.t}`, z); l.append(c, t);
+  $('#slots .l').append(l);
+});
+$('#slots').hidden = !free.length;
+const when = () => { const a = [...document.querySelectorAll('#slots :checked')].map(c => free[c.value]);
+  return a.length ? `Нам удобно (время московское): ${a.map(s => `${DAYS[s.d - 1]}, ${s.t}`).join('; ')}. ` : ''; };
+
 // Сообщение для записи
 const text = () => { const c = $('#f-city').value.trim();
-  return `Здравствуйте, Уссама! Хочу записать на урок ребёнка, ${$('#f-grade').value} класс${c ? `, наш город: ${c}` : ''}. Нужно ${$('#f-need').value}. На уроке рядом с ребёнком всегда будет взрослый. Когда можно познакомиться?`; };
+  return `Здравствуйте, Уссама! Хочу записать на урок ребёнка, ${$('#f-grade').value} класс${c ? `, наш город: ${c}` : ''}. Нужно ${$('#f-need').value}. ${when()}На уроке рядом с ребёнком всегда будет взрослый. ${when() ? 'Подойдёт ли вам это время?' : 'Когда можно познакомиться?'}`; };
 function msg() {
   $('#msg').textContent = text();
   if (CONTACTS.email) {
