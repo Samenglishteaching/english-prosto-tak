@@ -105,4 +105,4 @@ blockquote{margin:18px 0 0;font:600 clamp(18px,2vw,23px)/1.4 "Golos Text",sans-s
 /* расписание уроков */
 .slots{border:0;margin:0;padding:0;min-width:0}.slots legend{padding:0;margin-bottom:8px;font-weight:600}.slots .l{display:grid;grid-template-columns:repeat(auto-fill,minmax(205px,1fr));gap:8px}
 .slots label{display:flex;gap:10px;align-items:center;min-height:56px;padding:8px 12px;border-radius:14px;background:#e4f6fd;cursor:pointer;line-height:1.25}.slots label:has(:checked){background:var(--yellow)}.slots input{width:22px;height:22px;min-height:0;flex:none;padding:0;accent-color:var(--red)}
-.slots small{display:block;font-size:14px}.slots p,.mailhelp{margin:8px 0 0;font-size:15px}.mailhelp{margin:0}
+.slots small{display:block;font-size:14px}.slots p,.mailhelp{margin:8px 0 0;font-size:15px}.mailhelp{margin:0;overflow-wrap:anywhere}.web p{margin:0 0 8px;font-weight:600}.web .row{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:0}.web .btn{background:#e4f6fd;color:var(--ink);padding:8px 12px;text-align:center}.web .btn:hover{background:var(--yellow)}#links .btn{overflow-wrap:anywhere}

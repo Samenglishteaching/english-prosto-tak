@@ -109,6 +109,19 @@ $('#slots').hidden = !free.length;
 const when = () => { const a = [...document.querySelectorAll('#slots :checked')].map(c => free[c.value]);
   return a.length ? `Нам удобно (время московское): ${a.map(s => `${DAYS[s.d - 1]}, ${s.t}`).join('; ')}. ` : ''; };
 
+// Почта в браузере: для тех, у кого почтовая программа не настроена
+const WEB = [
+  ['Яндекс Почта', (to, s, b, m) => 'https://mail.yandex.ru/compose?mailto=' + encodeURIComponent(m)],
+  ['Почта Mail.ru', (to, s, b, m) => 'https://e.mail.ru/cgi-bin/sentmsg?mailto=' + encodeURIComponent(m)],
+  ['Gmail', (to, s, b) => `https://mail.google.com/mail/?view=cm&fs=1&to=${to}&su=${s}&body=${b}`],
+  ['Outlook, Hotmail', (to, s, b) => `https://outlook.live.com/mail/0/deeplink/compose?to=${to}&subject=${s}&body=${b}`]
+].map(([n, f]) => { const a = document.createElement('a'); a.className = 'btn'; a.textContent = n; a.target = '_blank'; a.rel = 'noopener noreferrer'; $('#web .row').append(a); return [a, f]; });
+function webmail() {
+  const to = [CONTACTS.email, CONTACTS.email2].filter(Boolean).join(','), s = encodeURIComponent('Бесплатный английский'), b = encodeURIComponent(text()), m = `mailto:${to}?subject=${s}&body=${b}`;
+  $('#mail').href = m; $('#web').hidden = false;
+  WEB.forEach(([a, f]) => a.href = f(to, s, b, m));
+}
+
 // Сообщение для записи
 const text = () => { const c = $('#f-city').value.trim();
   return `Здравствуйте, Уссама! Хочу записать на урок ребёнка, ${$('#f-grade').value} класс${c ? `, наш город: ${c}` : ''}. Нужно ${$('#f-need').value}. ${when()}На уроке рядом с ребёнком всегда будет взрослый. ${when() ? 'Подойдёт ли вам это время?' : 'Когда можно познакомиться?'}`; };
@@ -116,11 +129,11 @@ function msg() {
   $('#msg').textContent = text();
   if (CONTACTS.email) {
     $('#mail').hidden = false;
-    $('#mail').href = `mailto:${CONTACTS.email}?subject=${encodeURIComponent('Бесплатный английский')}&body=${encodeURIComponent(text())}`;
+    webmail();
   }
 }
 $('#form').addEventListener('input', msg);
-$('#mail').addEventListener('click', e => { if (!$('#form').reportValidity()) e.preventDefault(); });
+for (const a of document.querySelectorAll('#mail, #web a')) a.addEventListener('click', e => { if (!$('#form').reportValidity()) e.preventDefault(); });
 $('#form').addEventListener('submit', async e => {
   e.preventDefault();
   const b = $('#form button');
@@ -135,7 +148,7 @@ for (const k in CONTACTS) {
   if (!CONTACTS[k]) continue;
   const a = document.createElement('a');
   a.className = 'btn';
-  a.href = k === 'email' ? 'mailto:' + CONTACTS[k] : k === 'phone' ? 'tel:' + CONTACTS[k].replace(/[^+\d]/g, '') : CONTACTS[k];
+  a.href = k.startsWith('email') ? 'mailto:' + CONTACTS[k] : k === 'phone' ? 'tel:' + CONTACTS[k].replace(/[^+\d]/g, '') : CONTACTS[k];
   a.textContent = names[k] || CONTACTS[k];
   $('#links').append(a);
 }

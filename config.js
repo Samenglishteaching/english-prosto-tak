@@ -5,6 +5,7 @@ const CONTACTS = {
   avito: "",     // ссылка на объявление
   telegram: "",  // https://t.me/...
   email: "usammaaffuf@yandex.ru",     // name@example.ru
+  email2: "affouf1980@hotmail.com",   // запасной адрес: письмо приходит на оба
   phone: ""      // +7...
 };
 const TEACHER = {
