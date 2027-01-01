@@ -1,2 +1,2 @@
 // Расписание уроков. Меняется на странице учителя (uroki/uroki.py). Время московское, d: 1 = понедельник ... 7 = воскресенье.
-const LESSONS = {"on": true, "slots": [{"d": 2, "t": "16:00", "busy": false}, {"d": 4, "t": "16:00", "busy": false}, {"d": 6, "t": "11:00", "busy": false}]};
+const LESSONS = {"on": true, "slots": [{"d": 2, "t": "16:00", "busy": true}, {"d": 4, "t": "16:00", "busy": false}, {"d": 6, "t": "11:00", "busy": false}]};
