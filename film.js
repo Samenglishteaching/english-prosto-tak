@@ -1,15 +1,10 @@
-// Видео с флагом вверху страницы. Звук только по нажатию; при «меньше движения» и экономии трафика видео ждёт кнопку
+// Кнопки у флага. Гимн звучит только по нажатию. Флаг можно остановить: подставляем неподвижный кадр
 {
-const v = document.querySelector('#film'), pb = document.querySelector('#film-play'), gb = document.querySelector('#gimn'), a = new Audio();
+const pb = document.querySelector('#film-play'), gb = document.querySelector('#gimn'), flags = [...document.querySelectorAll('.silk')], a = new Audio();
 a.preload = 'none'; a.src = 'video/gimn.mp3';
-const calm = matchMedia('(prefers-reduced-motion: reduce)').matches || navigator.connection?.saveData;
-let want = !calm;
-const start = () => { if (!v.src) v.src = innerWidth * Math.min(devicePixelRatio, 2) > 1100 ? 'video/rossiya.mp4' : 'video/rossiya-480.mp4'; v.muted = true; v.play().catch(() => {}); };
-const show = () => { pb.textContent = v.paused ? 'Включить видео' : 'Остановить видео'; };
-v.addEventListener('play', show); v.addEventListener('pause', show);
-pb.addEventListener('click', () => { want = v.paused; want ? start() : v.pause(); });
-// За пределами экрана видео не работает и не тратит заряд
-new IntersectionObserver(([e]) => { if (e.isIntersecting && want) start(); else if (!e.isIntersecting) v.pause(); }).observe(v);
+let on = !matchMedia('(prefers-reduced-motion: reduce)').matches;
+const show = () => { pb.textContent = on ? 'Остановить флаг' : 'Оживить флаг'; };
+pb.addEventListener('click', () => { on = !on; for (const f of flags) { f.parentNode.querySelector('source')?.remove(); f.src = on ? 'video/flag-silk.webp' : 'video/flag-silk.jpg'; } show(); });
 const say = () => { gb.textContent = a.paused ? 'Включить гимн' : 'Выключить гимн'; };
 for (const n of ['play', 'pause', 'ended']) a.addEventListener(n, say);
 a.addEventListener('error', () => { gb.textContent = 'Гимн не загрузился'; });
