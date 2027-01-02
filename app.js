@@ -91,23 +91,29 @@ $('#quiz').addEventListener('click', e => {
   } else pick(grade);
 });
 
-// Расписание из raspisanie.js: показываем только свободное время и только когда запись открыта
-const DAYS = ['понедельник', 'вторник', 'среда', 'четверг', 'пятница', 'суббота', 'воскресенье'];
-const free = typeof LESSONS === 'object' && LESSONS.on ? LESSONS.slots.filter(s => !s.busy) : [];
-function here(s) { // то же время по часам посетителя
-  const m = new Date(Date.now() + 108e5), [h, min] = s.t.split(':');
-  const x = new Date(Date.UTC(m.getUTCFullYear(), m.getUTCMonth(), m.getUTCDate() + (s.d - (m.getUTCDay() || 7) + 7) % 7, h - 3, min));
-  return x.getTimezoneOffset() === -180 ? '' : `у вас ${x.toLocaleString('ru', { weekday: 'short', hour: '2-digit', minute: '2-digit' })}`;
+// Заявка на урок: тема, к какому дню, удобные дни и часы. Время урока выбирает учитель
+const F = id => $('#f-' + id), pad2 = n => String(n).padStart(2, '0'), line = s => s.trim().replace(/\s+/g, ' ');
+const iso = d => `${d.getFullYear()}-${pad2(d.getMonth() + 1)}-${pad2(d.getDate())}`, dmy = v => v ? v.split('-').reverse().join('.') : '…';
+function zone() { // часы посетителя и московские
+  const off = -new Date((F('d1').value || iso(new Date())) + 'T12:00').getTimezoneOffset(), a = Math.abs(off);
+  const msk = t => { const m = (+t.slice(0, 2) * 60 + +t.slice(3) - off + 180 + 2880) % 1440; return pad2(m / 60 | 0) + ':' + pad2(m % 60); };
+  return [`UTC${off < 0 ? '-' : '+'}${pad2(a / 60 | 0)}:${pad2(a % 60)}`, msk];
 }
-free.forEach((s, i) => {
-  const l = document.createElement('label'), c = document.createElement('input'), t = document.createElement('span'), z = document.createElement('small');
-  c.type = 'checkbox'; c.value = i; z.textContent = here(s);
-  t.append(`${DAYS[s.d - 1]}, ${s.t}`, z); l.append(c, t);
-  $('#slots .l').append(l);
-});
-$('#slots').hidden = !free.length;
-const when = () => { const a = [...document.querySelectorAll('#slots :checked')].map(c => free[c.value]);
-  return a.length ? `Нам удобно (время московское): ${a.map(s => `${DAYS[s.d - 1]}, ${s.t}`).join('; ')}. ` : ''; };
+function request() {
+  const [utc, msk] = zone(), t1 = F('t1').value, t2 = F('t2').value, by = F('by').value, c = line(F('city').value), w = line(F('wish').value);
+  return [`Здравствуйте, Уссама! Хочу записать на урок ребёнка, ${F('grade').value} класс.`, `Тема: ${line(F('topic').value) || '…'}`, `Нужно: ${F('need').value}`, by && `Подготовиться к: ${dmy(by)}`,
+    `Удобные дни: с ${dmy(F('d1').value)} по ${dmy(F('d2').value)}`, `Удобное время: с ${t1 || '…'} до ${t2 || '…'} (${utc}${t1 && t2 ? `, по Москве с ${msk(t1)} до ${msk(t2)}` : ''})`,
+    w && `Пожелания: ${w}`, c && `Город: ${c}`, 'На уроке рядом с ребёнком всегда будет взрослый.', F('photo').checked && 'Фото страницы прилагаю к письму.'].filter(Boolean).join('\n');
+}
+function rules() {
+  const d1 = F('d1').value, d2 = F('d2').value, t1 = F('t1').value, t2 = F('t2').value, m = t => +t.slice(0, 2) * 60 + +t.slice(3);
+  F('d2').setCustomValidity(d1 && d2 && d2 < d1 ? 'Последний день должен быть не раньше первого.' : '');
+  F('t2').setCustomValidity(t1 && t2 && m(t2) - m(t1) < 60 ? 'Урок длится час: выберите промежуток не меньше часа.' : '');
+  $('#photo-how').hidden = !F('photo').checked;
+}
+for (const k of ['d1', 'd2', 'by']) F(k).min = iso(new Date());
+{ const q = new URLSearchParams(location.search), g = q.get('klass'); if (/^[3-6]$/.test(g)) F('grade').value = g; if (q.get('tema')) F('topic').value = q.get('tema').slice(0, 120); }
+rules(); $('#form').addEventListener('input', rules);
 
 // Почта в браузере: для тех, у кого почтовая программа не настроена
 const WEB = [
@@ -123,8 +129,7 @@ function webmail() {
 }
 
 // Сообщение для записи
-const text = () => { const c = $('#f-city').value.trim();
-  return `Здравствуйте, Уссама! Хочу записать на урок ребёнка, ${$('#f-grade').value} класс${c ? `, наш город: ${c}` : ''}. Нужно ${$('#f-need').value}. ${when()}На уроке рядом с ребёнком всегда будет взрослый. ${when() ? 'Подойдёт ли вам это время?' : 'Когда можно познакомиться?'}`; };
+const text = request;
 function msg() {
   $('#msg').textContent = text();
   if (CONTACTS.email) {

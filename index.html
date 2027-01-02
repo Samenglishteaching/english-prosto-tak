@@ -155,14 +155,20 @@
 <section class="contact" id="contact">
   <div>
     <h2>Запишите ребёнка на&nbsp;урок</h2>
-    <p>Отметьте класс и тему, скопируйте сообщение и пришлите его мне. Записывает взрослый, который отвечает за ребёнка (законный представитель). Фамилия ребёнка не нужна.</p>
+    <p>Напишите тему и дни, когда ребёнку удобно, и приложите к письму фото страницы. Я выберу время урока и отвечу вам письмом. Записывает взрослый, который отвечает за ребёнка (законный представитель). Фамилия ребёнка не нужна.</p>
     <div id="links" class="row"></div>
   </div>
   <form id="form">
     <label for="f-grade">Класс<select id="f-grade"><option>3</option><option>4</option><option>5</option><option>6</option></select></label>
     <label for="f-need">С чем помочь<select id="f-need"><option>подтянуть школьную программу</option><option>научиться читать</option><option>разобраться с грамматикой</option><option>начать говорить</option><option>подготовиться к контрольной</option></select></label>
-    <fieldset class="slots" id="slots" hidden><legend>Удобное время урока (московское)</legend><div class="l"></div><p>Можно отметить несколько. Расписание пробное: время может измениться и закрепляется за вами после моего ответа.</p></fieldset>
+    <label for="f-topic">Тема урока<input id="f-topic" required maxlength="120" autocomplete="off" placeholder="Например: Past Simple, учебник, с. 45"></label>
+    <label for="f-by">К какому дню подготовиться (если есть урок или контрольная)<input type="date" id="f-by"></label>
+    <fieldset class="span"><legend>В какие дни удобно</legend><label for="f-d1">с<input type="date" id="f-d1" required></label><label for="f-d2">по<input type="date" id="f-d2" required></label></fieldset>
+    <fieldset class="span"><legend>В какое время, по вашим часам</legend><label for="f-t1">с<input type="time" id="f-t1" required></label><label for="f-t2">до<input type="time" id="f-t2" required></label></fieldset>
+    <label for="f-wish">Пожелания<input id="f-wish" maxlength="200" autocomplete="off" placeholder="Например: по средам кружок"></label>
     <label for="f-city">Город<input id="f-city" placeholder="Например, Омск" autocomplete="off"></label>
+    <label class="check" for="f-photo"><input type="checkbox" id="f-photo"><span>Приложу к письму фото страницы учебника или тетради</span></label>
+    <p class="how" id="photo-how" hidden>Сфотографируйте страницу. Когда откроется письмо, нажмите на скрепку, выберите фото и только потом отправляйте. На фото не должно быть лица и фамилии ребёнка.</p>
     <label class="check" for="f-parent"><input type="checkbox" id="f-parent" required><span>Я отвечаю за ребёнка, и на уроке рядом с ним всегда будет взрослый</span></label>
     <label class="check" for="f-agree"><input type="checkbox" id="f-agree" required><span>Согласен на обработку данных из письма по <a href="pravo.html" target="_blank" rel="noopener">этим правилам</a></span></label>
     <output id="msg"></output>
@@ -175,7 +181,6 @@
 </main>
 <footer><b>Английский просто так</b><span>Официальный сайт Уссамы Аффуфа. Бета-версия</span><a href="pravo.html">Правовая информация</a><a id="share" hidden>Рассказать друзьям во ВКонтакте</a></footer>
 <script src="config.js"></script>
-<script src="raspisanie.js"></script>
 <script src="app.js"></script>
 </body>
 </html>
