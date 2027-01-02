@@ -28,6 +28,15 @@
 </div></header>
 <nav class="tabbar noprint" aria-label="Быстрое меню"><a href="index.html" aria-current=true><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11.500 12 4l9 7.500M6 10v9.500h12V10M10 19.500v-5h4v5"/></svg><span>Главная</span></a><a href="index.html#grades"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h7v14H4zM13 5h7v14h-7zM7 9h1M16 9h1"/></svg><span>Классы</span></a><a href="skazka/3-1.html"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7c-2-2-5-2-8-2v13c3 0 6 0 8 2 2-2 5-2 8-2V5c-3 0-6 0-8 2ZM12 7v13"/></svg><span>Сказка</span></a><a href="pesni/3-klass.html"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V6l10-2v12M9 18a2.500 2.500 0 1 1-5 0 2.500 2.500 0 0 1 5 0ZM19 16a2.500 2.500 0 1 1-5 0 2.500 2.500 0 0 1 5 0Z"/></svg><span>Песни</span></a><a href="index.html#vzroslym"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 11a3.500 3.500 0 1 0 0-7 3.500 3.500 0 0 0 0 7ZM5 20c0-4 3-6 7-6s7 2 7 6"/></svg><span>Взрослым</span></a></nav>
 <main id="main">
+<section class="fest" id="rozhdestvo" data-day="01-07" hidden>
+  <div class="scene7"><picture><source media="(max-width:800px)" srcset="video/zima-m.webp"><img src="video/zima.webp" width="2000" height="1125" loading="lazy" alt="Снежное утро: медведь с фонариком машет лапой у наряженной ёлки, под ёлкой три подарка, рядом домик в снегу"></picture><canvas id="sneg" aria-hidden="true"></canvas>
+    <div class="wish"><h2>С&nbsp;Рождеством!</h2><p>Мира, здоровья и радости каждой семье. Сегодня 7&nbsp;января, праздник и выходной.</p>
+      <div class="row"><a class="btn" href="#rozh-en">Учим праздничные фразы</a><button class="tool" id="sneg-stop" type="button" hidden>Остановить снег</button></div></div></div>
+  <div class="fest2">
+    <div><h3>Почему 7 января?</h3><p>Русская православная церковь отмечает праздники по старому, юлианскому календарю. В нём 25&nbsp;декабря наступает на 13 дней позже, и это как раз 7&nbsp;января.</p><p>Вечер накануне называют сочельником. По традиции семья ждёт первую звезду в память о Вифлеемской звезде. Рождественской звездой украшают и верхушку ёлки.</p><p>Выходным этот день снова стал в 1991 году.</p></div>
+    <div id="rozh-en"><h3>Три фразы по-английски</h3><ul class="say"><li><button type="button" data-say="video/merry-christmas-everyone.mp3" aria-label="Послушать: Merry Christmas, everyone!"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7Z"/></svg></button><p><b lang="en">Merry Christmas, everyone!</b>Всех с Рождеством!</p></li><li><button type="button" data-say="video/there-are-three-presents-under-the-tree.mp3" aria-label="Послушать: There are three presents under the tree."><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7Z"/></svg></button><p><b lang="en">There are three presents under the tree.</b>Под ёлкой три подарка.</p></li><li><button type="button" data-say="video/the-star-is-on-top-of-the-tree.mp3" aria-label="Послушать: The star is on top of the tree."><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7Z"/></svg></button><p><b lang="en">The star is on top of the tree.</b>Звезда на верхушке ёлки.</p></li></ul><p class="small">Найди на картинке подарки и звезду, нажми на кнопку и повтори вслух.</p></div>
+  </div>
+</section>
 
 <section class="flag" id="top">
   <canvas id="znamya" aria-hidden="true"></canvas>
@@ -198,6 +207,7 @@
 <script src="config.js"></script>
 <script src="app.js"></script>
 <script src="rossiya/data.js"></script>
+<script src="prazdnik.js"></script>
 <script src="znamya.js"></script>
 <script src="ugolok.js"></script>
 </body>
