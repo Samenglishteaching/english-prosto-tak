@@ -14,37 +14,48 @@
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://samenglishteaching.github.io/english-prosto-tak/og.png">
 <meta property="og:url" content="https://samenglishteaching.github.io/english-prosto-tak/">
-<meta name="theme-color" content="#8edcf7">
+<meta name="theme-color" content="#ffffff">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="fonts.css">
 <link rel="stylesheet" href="style.css">
 </head>
-<body>
-<header><a class="tick" href="#rule"><span class="run"><span class="set"><span>Урок проходит, когда рядом есть взрослый</span><span>Рядом взрослый, и учиться спокойнее</span></span><span class="set" aria-hidden="true"><span>Урок проходит, когда рядом есть взрослый</span><span>Рядом взрослый, и учиться спокойнее</span></span><span class="set two2" aria-hidden="true"><span>Урок проходит, когда рядом есть взрослый</span><span>Рядом взрослый, и учиться спокойнее</span></span><span class="set two2" aria-hidden="true"><span>Урок проходит, когда рядом есть взрослый</span><span>Рядом взрослый, и учиться спокойнее</span></span></span></a>
-<div class="bar">
+<body class="dom">
+<a class="skip" href="#main">К содержанию</a>
+<header><div class="bar">
   <a class="logo" href="#top">Просто так</a>
-  <nav aria-label="Разделы"><a href="#razdely">Классы</a><a href="skazka/3-1.html">Сказка</a><a href="pesni/3-klass.html">Песни</a><a href="#teacher">Учитель</a><a href="#parents">Важно знать</a></nav>
+  <nav aria-label="Разделы"><a href="#grades">Классы</a><a href="#uchis">Учиться</a><a href="#klassy-test">Проверить себя</a><a href="#uchebniki">Учебники</a><a href="#vzroslym">Взрослым</a></nav>
   <a class="btn small" href="#contact">Записаться</a>
 </div></header>
+<nav class="tabbar noprint" aria-label="Быстрое меню"><a href="index.html" aria-current=true><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11.500 12 4l9 7.500M6 10v9.500h12V10M10 19.500v-5h4v5"/></svg><span>Главная</span></a><a href="index.html#grades"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h7v14H4zM13 5h7v14h-7zM7 9h1M16 9h1"/></svg><span>Классы</span></a><a href="skazka/3-1.html"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7c-2-2-5-2-8-2v13c3 0 6 0 8 2 2-2 5-2 8-2V5c-3 0-6 0-8 2ZM12 7v13"/></svg><span>Сказка</span></a><a href="pesni/3-klass.html"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V6l10-2v12M9 18a2.500 2.500 0 1 1-5 0 2.500 2.500 0 0 1 5 0ZM19 16a2.500 2.500 0 1 1-5 0 2.500 2.500 0 0 1 5 0Z"/></svg><span>Песни</span></a><a href="index.html#vzroslym"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 11a3.500 3.500 0 1 0 0-7 3.500 3.500 0 0 0 0 7ZM5 20c0-4 3-6 7-6s7 2 7 6"/></svg><span>Взрослым</span></a></nav>
+<main id="main">
+<section class="flag" id="top">
+  <canvas id="znamya" aria-hidden="true"></canvas>
+  <div class="s1"><h1>Английский <span>просто&nbsp;так</span></h1></div>
+  <div class="s2"><p>Бесплатно для школьников всей России. Без рекламы и регистрации.</p>
+    <div class="doors"><a class="door kid" href="#grades"><b>Учиться сейчас</b><span>детям, 3–9 классы</span></a><a class="door" href="#contact"><b>Записать ребёнка</b><span>взрослым, 3–6 классы</span></a></div></div>
+  <div class="s3"><a class="vow" href="#rule">На уроке рядом с ребёнком всегда есть взрослый</a>
+    <div class="tools"><button class="tool" id="gimn" type="button" hidden><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7Z"/></svg><span>Включить гимн</span></button><button class="tool" id="film-play" type="button" hidden><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14M16 5v14"/></svg><span>Остановить флаг</span></button></div></div>
+  <div class="bear" aria-hidden="true"></div>
+</section>
 
-<main id="top">
-<section class="hero">
-  <a class="sign l" href="#rule"><b>Важно!</b>Урок проходит, когда рядом есть взрослый</a>
-  <a class="sign r" href="#rule"><b>Важно!</b>Рядом взрослый, и учиться спокойнее</a>
-  <div class="topf">
-  <div class="flagc"><div class="flagb"><picture><source media="(prefers-reduced-motion: reduce)" srcset="video/flag-silk.jpg"><img class="silk" src="video/flag-silk.webp" width="480" height="480" alt="Флаг России на ветру"></picture></div><button class="tool" id="gimn" type="button" hidden>Включить гимн</button></div>
-  <div class="intro">
-    <h1>Английский просто&nbsp;так</h1>
-    <p>Бесплатные онлайн-уроки для 3–6 классов по российской школьной программе. Из любого города, нужен только интернет.</p>
-    <div class="row main"><a class="btn" href="#contact">Записать ребёнка</a></div>
-    <div class="row more2"><a href="skazka/3-1.html">Сказка на английском</a><a href="#classes">Проверить себя</a></div>
-    <p class="beta"><b>Бета-версия.</b> Сайт работает в экспериментальном режиме, и мы его развиваем. Нашли ошибку? <a href="mailto:usammaaffuf@yandex.ru?subject=%D0%9E%D1%88%D0%B8%D0%B1%D0%BA%D0%B0%20%D0%BD%D0%B0%20%D1%81%D0%B0%D0%B9%D1%82%D0%B5">Напишите мне</a></p>
+<section class="pickme" id="grades">
+  <h2>В каком ты классе?</h2>
+  <nav class="tiles7" aria-label="Страницы классов"><a class="g3" href="klass/3.html"><b>3</b><span>класс</span></a><a class="g4" href="klass/4.html"><b>4</b><span>класс</span></a><a class="g5" href="klass/5.html"><b>5</b><span>класс</span></a><a class="g6" href="klass/6.html"><b>6</b><span>класс</span></a><a class="g7" href="klass/7.html"><b>7</b><span>класс</span></a><a class="g8" href="klass/8.html"><b>8</b><span>класс</span></a><a class="g9" href="klass/9.html"><b>9</b><span>класс</span></a></nav>
+</section>
+
+<section class="learn" id="uchis">
+  <h2>С чего начнём сегодня?</h2>
+  <div class="bento">
+    <a class="bx story" href="skazka/3-1.html"><img src="skazka/kartinki/s6_0.webp" srcset="skazka/kartinki/s6_0-m.webp 800w, skazka/kartinki/s6_0.webp 1400w" sizes="(max-width:800px) 100vw, 700px" width="1400" height="980" loading="lazy" alt=""><div><h3>Сказка о медведе и пропавшей кошке</h3><p>Открой книгу: шесть 3D-сцен с английской озвучкой. 3 класс.</p></div></a>
+    <a class="bx day" href="segodnya/index.html"><div><h3>Пять вопросов дня</h3><p>Каждый день новые, у всего класса одинаковые. Сколько наберёшь?</p></div><i class="dots" aria-hidden="true"><u></u><u></u><u></u><u></u><u></u></i></a>
+    <a class="bx sing3" href="pesni/3-klass.html"><div class="pics"><svg class="pic" viewBox="0 0 160 160" aria-hidden="true"><path d="M44 46q-20-4-18-24M116 46q20-4 18-24" fill="none" stroke="#e9c27a" stroke-width="10" stroke-linecap="round"/><path d="M42 42h76l-8 74H50Z" fill="#fff"/><path d="M42 42h34q2 36-27 42Z" fill="#2b1a5a"/><ellipse cx="26" cy="62" rx="18" ry="9" fill="#2b1a5a"/><ellipse cx="134" cy="62" rx="18" ry="9" fill="#fff"/><rect x="42" y="98" width="76" height="44" rx="22" fill="#ffb3ab"/><circle cx="66" cy="118" r="5" fill="#2b1a5a"/><circle cx="94" cy="118" r="5" fill="#2b1a5a"/><circle cx="62" cy="72" r="6" fill="#fff"/><circle cx="98" cy="72" r="5" fill="#2b1a5a"/></svg><svg class="pic" viewBox="0 0 160 160" aria-hidden="true"><path d="m80 16 19 42 46 5-34 31 9 45-40-23-40 23 9-45L15 63l46-5Z" fill="#ffd23f"/><path d="M80 16v100l-40 23 9-45L15 63l46-5Z" fill="#ffe27a"/><circle cx="68" cy="78" r="4.500" fill="#2b1a5a"/><circle cx="92" cy="78" r="4.500" fill="#2b1a5a"/><path d="M70 92q10 9 20 0" fill="none" stroke="#2b1a5a" stroke-width="4" stroke-linecap="round"/></svg><svg class="pic" viewBox="0 0 160 160" aria-hidden="true"><path d="M76 22v84" stroke="#7d4a2d" stroke-width="7"/><path d="M84 26v68h48Z" fill="#fff"/><path d="M68 42v52H32Z" fill="#ffd23f"/><path d="M18 104h124l-20 32H38Z" fill="#e8382b"/><path d="M0 138q20-12 40 0t40 0 40 0 40 0v22H0Z" fill="#1b7fd0"/></svg></div><div><h3>Шесть песен</h3><p>Мелодия играет, слова загораются по слогам.</p></div></a>
+    <a class="bx all42" href="temy/index.html"><b class="huge" aria-hidden="true">42</b><div><h3>Все 42 темы</h3><p>Правило простыми словами и упражнения с проверкой, 3–9 классы.</p></div></a>
   </div>
-  <div class="flagc"><div class="flagb"><picture><source media="(prefers-reduced-motion: reduce)" srcset="video/flag-silk.jpg"><img class="silk" src="video/flag-silk.webp" width="480" height="480" alt=""></picture></div><button class="tool" id="film-play" type="button" hidden>Остановить флаг</button></div>
-  </div>
-  <p class="word" id="word" aria-live="polite"><b>Нажимай на картинку</b><span>Найди 10 английских слов</span></p>
-<!--SCENE-->
-<svg id="scene" viewBox="0 0 1600 620" preserveAspectRatio="xMidYMax slice" role="group" aria-label="Картинка с английскими словами">
+</section>
+
+<section class="press">
+  <div class="ph"><h2>Нажми и услышь</h2><p class="word" id="word" aria-live="polite"><b>Нажимай на картинку</b><span>Найди 10 английских слов</span></p></div>
+  <div class="frame"><svg id="scene" viewBox="0 0 1600 620" preserveAspectRatio="xMidYMax slice" role="group" aria-label="Картинка с английскими словами">
   <defs>
     <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8edcf7"/><stop offset="1" stop-color="#e6f8ef"/></linearGradient>
     <linearGradient id="riv" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3fb6ea"/><stop offset="1" stop-color="#1b7fd0"/></linearGradient>
@@ -75,9 +86,29 @@
   <g class="o" data-en="boat" data-ru="лодка"><path d="M1000 470V558" stroke="#7a4a2b" stroke-width="6"/><path d="M1006 470 1064 540H1006Z" fill="#fff"/><path d="M994 484 954 540H994Z" fill="#ffd23f"/><path d="M936 552H1074L1050 590H962Z" fill="#ff4d3d"/><path d="M948 571H1062L1050 590H962Z" fill="#c42a24"/></g>
   <g class="o" data-en="fish" data-ru="рыба"><path d="M560 578c26-30 64-30 88 0-24 28-62 28-88 0Z" fill="#ffc51f"/><path d="M566 578 536 556V600Z" fill="#ff9d3b"/><path d="M590 598c20 6 42-2 58-20h-88q12 14 30 20Z" fill="#ff9d3b"/><circle cx="628" cy="571" r="5" fill="#2b1a5a"/></g>
 </svg>
-<!--/SCENE-->
+</div>
 </section>
 
+<div id="klassy-test"><section class="classes" id="classes">
+  <h2>Проверь себя за пять вопросов</h2>
+  <p class="lead">Выбери класс, с 3 по 6, и узнай, что уже получается.</p>
+  <div class="tabs" id="tabs" role="group" aria-label="Класс"></div>
+  <div class="two">
+    <div id="plan"></div>
+    <div class="quiz" id="quiz" aria-live="polite"></div>
+  </div>
+</section></div>
+
+<section class="rus" id="rossiya"><div class="fl"><img class="foto" src="video/basil.jpg" width="800" height="650" loading="lazy" alt="Собор Василия Блаженного в Москве, солнечный день"></div><div class="ud"><h2>Уголок России</h2><div id="ugol" data-p=""><p>Открой календарь: праздники, история и люди, которыми гордится страна.</p></div><div class="row"><a class="btn" href="rossiya/index.html">Весь календарь</a></div></div></section>
+
+<section class="shelf" id="uchebniki">
+  <div><h2>Бесплатные учебники</h2><p>Авторские пособия этого сайта на русском языке, по федеральной программе. Скачай и распечатай. Где открыть официальный школьный учебник, написано на странице каждого класса.</p></div>
+  <nav class="spines" aria-label="Скачать учебники"><a href="pdf/uchebnik-3-klass.pdf" download><b>3 класс</b><span>PDF</span></a><a href="pdf/uchebnik-4-klass.pdf" download><b>4 класс</b><span>PDF</span></a><a href="pdf/uchebnik-5-klass.pdf" download><b>5 класс</b><span>PDF</span></a><a href="pdf/uchebnik-6-klass.pdf" download><b>6 класс</b><span>PDF</span></a><a href="pdf/uchebnik-7-klass.pdf" download><b>7 класс</b><span>PDF</span></a><a href="pdf/uchebnik-8-klass.pdf" download><b>8 класс</b><span>PDF</span></a><a href="pdf/uchebnik-9-klass.pdf" download><b>9 класс</b><span>PDF</span></a></nav>
+</section>
+
+<div class="grown" id="vzroslym">
+<section class="hi"><h2>Взрослым</h2><p>Кто ведёт уроки, как они проходят и почему это бесплатно.</p>
+  <nav class="jump" aria-label="Разделы для взрослых"><a href="#rule">Безопасность</a><a href="#steps">Как начать</a><a href="#teacher">Учитель</a><a href="#parents">Вопросы</a><a href="#contact">Запись</a></nav></section>
 <section class="rule" id="rule">
   <div>
     <h2>На уроке рядом с ребёнком всегда есть взрослый</h2>
@@ -85,34 +116,7 @@
     <p class="note">Это может быть любой взрослый, которому ребёнок доверяет: кто-то из родных, опекун, воспитатель или педагог.</p>
   </div>
 </section>
-
-<section class="rus" id="rossiya"><div class="fl"><img class="foto" src="video/basil.jpg" width="800" height="650" loading="lazy" alt="Собор Василия Блаженного в Москве, солнечный день"></div><div class="ud"><h2>Уголок России</h2><div id="ugol" data-p=""><p>Открой календарь: праздники, история и люди, которыми гордится страна.</p></div><div class="row"><a class="btn" href="rossiya/index.html">Весь календарь</a></div></div></section>
-
-<section class="parts" id="razdely">
-  <h2>Что здесь есть</h2>
-  <div class="grid4">
-    <a class="part p1" href="skazka/3-1.html"><img src="skazka/kartinki/s1_0.webp" width="1400" height="980" loading="lazy" alt=""><div><h3>Сказка</h3><p>3D-история о медведе и пропавшей кошке с английской озвучкой. 3 класс.</p></div></a>
-    <a class="part p2" href="pesni/3-klass.html"><div class="pics"><svg class="pic" viewBox="0 0 160 160" aria-hidden="true"><path d="M44 46q-20-4-18-24M116 46q20-4 18-24" fill="none" stroke="#e9c27a" stroke-width="10" stroke-linecap="round"/><path d="M42 42h76l-8 74H50Z" fill="#fff"/><path d="M42 42h34q2 36-27 42Z" fill="#2b1a5a"/><ellipse cx="26" cy="62" rx="18" ry="9" fill="#2b1a5a"/><ellipse cx="134" cy="62" rx="18" ry="9" fill="#fff"/><rect x="42" y="98" width="76" height="44" rx="22" fill="#ffb3ab"/><circle cx="66" cy="118" r="5" fill="#2b1a5a"/><circle cx="94" cy="118" r="5" fill="#2b1a5a"/><circle cx="62" cy="72" r="6" fill="#fff"/><circle cx="98" cy="72" r="5" fill="#2b1a5a"/></svg><svg class="pic" viewBox="0 0 160 160" aria-hidden="true"><path d="m80 16 19 42 46 5-34 31 9 45-40-23-40 23 9-45L15 63l46-5Z" fill="#ffd23f"/><path d="M80 16v100l-40 23 9-45L15 63l46-5Z" fill="#ffe27a"/><circle cx="68" cy="78" r="4.500" fill="#2b1a5a"/><circle cx="92" cy="78" r="4.500" fill="#2b1a5a"/><path d="M70 92q10 9 20 0" fill="none" stroke="#2b1a5a" stroke-width="4" stroke-linecap="round"/></svg><svg class="pic" viewBox="0 0 160 160" aria-hidden="true"><path d="M76 22v84" stroke="#7d4a2d" stroke-width="7"/><path d="M84 26v68h48Z" fill="#fff"/><path d="M68 42v52H32Z" fill="#ffd23f"/><path d="M18 104h124l-20 32H38Z" fill="#e8382b"/><path d="M0 138q20-12 40 0t40 0 40 0 40 0v22H0Z" fill="#1b7fd0"/></svg></div><div><h3>Песни</h3><p>Шесть песен: мелодия, слова по слогам и перевод. 3 класс.</p></div></a>
-    <a class="part p3" href="#grades"><div class="pics big" aria-hidden="true"><span>A</span><span>B</span><span>C</span></div><div><h3>Задания онлайн</h3><p>Шесть тем для каждого класса с 3 по 9, с проверкой и подсказками. Выбери класс ниже.</p></div></a>
-  </div>
-  <a class="daily" href="segodnya/index.html"><b>Пять вопросов дня</b><span>Каждый день другой набор, у всего класса одинаковый. Сколько наберёшь?</span></a>
-  <nav class="grades" id="grades" aria-label="Страницы классов"><a href="klass/3.html">3 класс</a><a href="klass/4.html">4 класс</a><a href="klass/5.html">5 класс</a><a href="klass/6.html">6 класс</a><a href="klass/7.html">7 класс</a><a href="klass/8.html">8 класс</a><a href="klass/9.html">9 класс</a></nav>
-  <p class="all"><a href="temy/index.html">Все 42 темы: правила и упражнения</a></p>
-  <h3 class="dl">Наши учебники в PDF, на русском языке</h3>
-  <p>Авторские пособия этого сайта по федеральной программе. Где открыть официальный школьный учебник, написано на странице каждого класса.</p>
-  <nav class="grades pdfs" aria-label="Скачать учебники"><a href="pdf/uchebnik-3-klass.pdf" download>3 класс<small>скачать</small></a><a href="pdf/uchebnik-4-klass.pdf" download>4 класс<small>скачать</small></a><a href="pdf/uchebnik-5-klass.pdf" download>5 класс<small>скачать</small></a><a href="pdf/uchebnik-6-klass.pdf" download>6 класс<small>скачать</small></a><a href="pdf/uchebnik-7-klass.pdf" download>7 класс<small>скачать</small></a><a href="pdf/uchebnik-8-klass.pdf" download>8 класс<small>скачать</small></a><a href="pdf/uchebnik-9-klass.pdf" download>9 класс<small>скачать</small></a></nav>
-</section>
-
-<section class="classes" id="classes">
-  <h2>Проверь себя за пять вопросов</h2>
-  <div class="tabs" id="tabs" role="group" aria-label="Класс"></div>
-  <div class="two">
-    <div id="plan"></div>
-    <div class="quiz" id="quiz" aria-live="polite"></div>
-  </div>
-</section>
-
-<section class="steps">
+<section class="steps" id="steps">
   <h2>Три шага до первого урока</h2>
   <ol>
     <li><h3>Напишите мне</h3><p>Укажите класс, город и то, что даётся трудно. Готовый текст сообщения можно собрать внизу страницы.</p></li>
@@ -120,7 +124,6 @@
     <li><h3>Начнём заниматься</h3><p>Уроки идут по видеосвязи, в удобное время по часам вашего города. Разбираем школьные темы, читаем и много говорим.</p></li>
   </ol>
 </section>
-
 <section class="teacher" id="teacher">
   <div class="hello">
     <img id="photo" alt="Уссама Аффуф" hidden>
@@ -137,19 +140,11 @@
     <div><dt>Четыре языка</dt><dd>Арабский родной, английский, русский и французский. Русский изучал в Омском государственном университете.</dd></div>
   </dl>
 </section>
-
 <section class="parents" id="parents">
   <h2>Что важно знать</h2>
-  <div class="camo">
-    <div class="in">
-      <img class="flag" src="video/flag-silk.jpg" width="480" height="480" loading="lazy" alt="Флаг России">
-      <div>
-        <h3>Уроки бесплатные</h3>
-        <p>Я не беру денег за уроки, не продаю курсы и не собираю пожертвования. Не переводите деньги ни мне, ни кому-либо от моего имени. Это моя личная волонтёрская инициатива, а не фонд и не школа.</p>
-        <blockquote>Нам силу даёт наша верность Отчизне.<br>Так было, так есть и так будет всегда!<cite>Государственный гимн Российской Федерации</cite></blockquote>
-      </div>
-    </div>
-  </div>
+  <div class="free"><div><h3>Уроки бесплатные</h3>
+    <p>Я не беру денег за уроки, не продаю курсы и не собираю пожертвования. Не переводите деньги ни мне, ни кому-либо от моего имени. Это моя личная волонтёрская инициатива, а не фонд и не школа.</p></div>
+    <blockquote>Нам силу даёт наша верность Отчизне.<br>Так было, так есть и так будет всегда!<cite>Государственный гимн Российской Федерации</cite></blockquote></div>
   <div class="faq">
     <details open><summary>Кто должен быть рядом на уроке?</summary><p>Любой взрослый, которому ребёнок доверяет: кто-то из родных, опекун, воспитатель или педагог. Он остаётся рядом с начала и до конца урока, это обязательное условие. О занятиях я договариваюсь только со взрослым, который отвечает за ребёнка.</p></details>
     <details><summary>Подойдёт ли наш учебник?</summary><p>Да. Темы 3–6 классов в школах России близки, а порядок зависит от учебника. Покажите его на первой встрече, и мы пойдём в ногу с классом.</p></details>
@@ -158,7 +153,6 @@
     <details><summary>Собирает ли сайт данные?</summary><p>Нет. Здесь нет регистрации, рекламы и счётчиков. Сообщение для записи собирается у вас на экране, отправляете его вы сами. Подробнее: <a href="pravo.html">правовая информация</a>.</p></details>
   </div>
 </section>
-
 <section class="contact" id="contact">
   <div>
     <h2>Запишите ребёнка на&nbsp;урок</h2>
@@ -185,12 +179,14 @@
     <button class="btn" type="submit">Скопировать сообщение</button>
   </form>
 </section>
+<section class="betas"><p class="beta"><b>Бета-версия.</b> Сайт работает в экспериментальном режиме, и мы его развиваем. Нашли ошибку? <a href="mailto:usammaaffuf@yandex.ru?subject=%D0%9E%D1%88%D0%B8%D0%B1%D0%BA%D0%B0%20%D0%BD%D0%B0%20%D1%81%D0%B0%D0%B9%D1%82%D0%B5">Напишите мне</a></p></section>
+</div>
 </main>
 <footer><b>Английский просто так</b><span>Официальный сайт Уссамы Аффуфа. Бета-версия</span><a href="pravo.html">Правовая информация</a><a id="share" hidden>Рассказать друзьям во ВКонтакте</a></footer>
 <script src="config.js"></script>
 <script src="app.js"></script>
 <script src="rossiya/data.js"></script>
-<script src="film.js"></script>
+<script src="znamya.js"></script>
 <script src="ugolok.js"></script>
 </body>
 </html>
