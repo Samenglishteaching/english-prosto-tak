@@ -5,7 +5,7 @@ if (day === box.dataset.day || new URLSearchParams(location.search).has('prazdni
   box.hidden = false;
   // Звук только по нажатию
   const a = new Audio(), btns = [...box.querySelectorAll('[data-say]')], mark = b => { for (const x of btns) x.classList.toggle('now', x === b); };
-  for (const b of btns) b.addEventListener('click', () => { a.src = b.dataset.say; mark(b); a.play().catch(() => mark()); });
+  for (const b of btns) b.addEventListener('click', () => { a.src = b.dataset.say; mark(b); a.play().catch(e => { if (e.name !== 'AbortError') mark(); }); });
   a.addEventListener('ended', () => mark());
   // Снег: мягкие хлопья, останавливается кнопкой и при «меньше движения»
   const c = box.querySelector('#sneg'), x = c.getContext('2d'), sb = box.querySelector('#sneg-stop'), calm = matchMedia('(prefers-reduced-motion: reduce)');
