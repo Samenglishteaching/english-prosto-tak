@@ -128,6 +128,11 @@ h2{letter-spacing:-.01em}
 .classes{background:var(--sun)}.classes h2{margin-bottom:10px}.classes .lead{margin-bottom:22px}
 .tabs button{min-height:64px}
 .rus{background:#fff}
+/* гимн: слова крупно, рядом шёлковый флаг */
+.anthem{background:var(--sky);display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.anthem h2{margin-bottom:20px;color:var(--blue)}.anthem blockquote{font:700 clamp(25px,3.1vw,42px)/1.24 Unbounded,sans-serif;letter-spacing:-.015em}.anthem blockquote p{margin:0 0 .5em;max-width:none}.anthem cite{font-size:17px;margin:0 0 24px}
+.anthem .enl{max-width:56ch;margin:0 0 26px;font-size:17px}.anthem .btn{gap:10px}.anthem .btn[hidden]{display:none}
+.anthem img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:30px}
 .shelf{background:var(--mist);display:grid;grid-template-columns:1fr 1.35fr;gap:clamp(28px,5vw,72px);align-items:end}.shelf h2{margin-bottom:16px}.shelf p{margin:0}
 .spines{display:flex;gap:8px;align-items:flex-end;border-bottom:10px solid #b98a55;border-radius:0 0 6px 6px;padding:0 10px}
 .spines a{flex:1;display:flex;align-items:center;justify-content:space-between;writing-mode:vertical-rl;transform:none;padding:18px 0;min-height:230px;border-radius:8px 8px 0 0;text-decoration:none;background:var(--c,#ffd23f);color:var(--t,#14245c);transition:transform .18s}.spines a:hover{transform:translateY(-12px)}
@@ -142,7 +147,7 @@ h2{letter-spacing:-.01em}
 .steps{background:#fff}.steps ol{list-style:none;counter-reset:s;margin:0;padding:0;display:grid;gap:0}
 .steps li{counter-increment:s;display:grid;grid-template-columns:clamp(70px,10vw,130px) minmax(0,.8fr) minmax(0,1.4fr);gap:4px 24px;align-items:center;padding:22px 0;border-top:2px solid var(--line)}.steps li:last-child{border-bottom:2px solid var(--line)}
 .steps li::before{content:counter(s);font:800 clamp(52px,7vw,92px)/1 Unbounded,sans-serif;color:var(--blue);background:none;width:auto;height:auto;margin:0}.steps h3{margin:0;font-size:clamp(20px,2vw,26px)}.steps p{margin:0;font-size:18px}
-.parents{background:var(--mist)}.free{display:grid;grid-template-columns:1.2fr 1fr;gap:clamp(20px,4vw,56px);align-items:center;background:#fff;border-radius:26px;padding:clamp(22px,3.4vw,42px);margin-bottom:16px}.free h3{font-size:clamp(22px,2.4vw,30px)}.free p{margin:0}
+.parents{background:var(--mist)}.free{background:#fff;border-radius:26px;padding:clamp(22px,3.4vw,42px);margin-bottom:16px}.free h3{font-size:clamp(22px,2.4vw,30px)}.free p{margin:0}
 blockquote{margin:0;font:600 clamp(18px,1.9vw,23px)/1.4 "Golos Text",sans-serif;text-wrap:balance}cite{display:block;font:400 15px "Golos Text",sans-serif;margin-top:8px}
 .contact{background:var(--sun);align-items:start}
 .contact form{box-shadow:0 10px 40px #14245c1f}
@@ -162,7 +167,7 @@ blockquote{margin:0;font:600 clamp(18px,1.9vw,23px)/1.4 "Golos Text",sans-serif;
   .tiles7{display:flex;flex-wrap:wrap;gap:10px}.tiles7 a{flex:1 1 calc(25% - 10px);padding:14px 4px 12px;border-radius:20px}.tiles7 span{font-size:16px}
   .bento{grid-template-columns:minmax(0,1fr);gap:14px}.story,.all42{grid-row:auto;grid-column:auto}.bx{min-height:0;border-radius:24px}.all42{gap:18px}.huge{font-size:76px}
   .word{transform:none;margin:0;padding:0;text-align:left;white-space:normal}.frame{margin:0 -16px;border-radius:0}
-  .shelf,.free{grid-template-columns:minmax(0,1fr)}.spines{gap:5px;padding:0 4px}.spines b{font-size:16px}
+  .shelf,.anthem{grid-template-columns:minmax(0,1fr)}.anthem picture{order:-1}.anthem img{aspect-ratio:3/2}.spines{gap:5px;padding:0 4px}.spines b{font-size:16px}
   .steps li{grid-template-columns:62px minmax(0,1fr)}.steps li::before{grid-row:1/3}.steps p{font-size:17px}
 }
 @media(min-width:801px) and (max-width:1060px){.dom .bar{gap:16px}.dom .bar nav{gap:15px}.dom .bar nav a{font-size:16px}.dom .bar nav a[href="#uchebniki"]{display:none}}

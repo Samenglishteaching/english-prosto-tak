@@ -3,7 +3,7 @@
 // Под холстом всегда лежит неподвижная картинка из style.css: пустого места не будет
 {
 let cv = document.querySelector('#znamya');
-const pb = document.querySelector('#film-play'), gb = document.querySelector('#gimn'), root = document.documentElement;
+const pb = document.querySelector('#film-play'), gb = document.querySelector('#gimn'), gbs = [gb, document.querySelector('#gimn2')], silk = document.querySelector('#silk'), root = document.documentElement;
 const calm = matchMedia('(prefers-reduced-motion: reduce)');
 let on = !calm.matches, seen = true, raf = 0, clock = 7, last = 0, draw = null, resize = null;
 const wind = { x: 0, y: 0, z: 0 }, hero = cv.parentElement;
@@ -111,15 +111,17 @@ function run() { if (!raf && on && seen && draw) { last = 0; raf = requestAnimat
 document.addEventListener('visibilitychange', run);
 
 const show = () => { pb.querySelector('span').textContent = on ? 'Остановить флаг' : 'Оживить флаг'; root.classList.toggle('still', !on); };
-pb.addEventListener('click', () => { on = !on; show(); run(); });
+// Шёлковый флаг у слов гимна слушается той же кнопки
+const still = () => { silk.parentElement.querySelector('source')?.remove(); silk.src = on ? 'video/flag-silk.webp' : 'video/flag-silk.jpg'; };
+pb.addEventListener('click', () => { on = !on; show(); still(); run(); });
 calm.addEventListener('change', () => { on = !calm.matches; show(); run(); });
 const a = new Audio(); a.preload = 'none'; a.src = 'video/gimn.mp3';
-const gt = t => { gb.querySelector('span').textContent = t; };
+const gt = t => { for (const b of gbs) b.querySelector('span').textContent = t; };
 for (const n of ['play', 'pause', 'ended']) a.addEventListener(n, () => gt(a.paused ? 'Включить гимн' : 'Выключить гимн'));
 a.addEventListener('error', () => gt('Гимн не загрузился'));
-gb.addEventListener('click', () => { if (a.paused) a.play().catch(() => {}); else { a.pause(); a.currentTime = 0; } });
+for (const b of gbs) b.addEventListener('click', () => { if (a.paused) a.play().catch(() => {}); else { a.pause(); a.currentTime = 0; } });
 hero.addEventListener('pointermove', e => { const r = cv.getBoundingClientRect(); wind.x = e.clientX - r.left; wind.y = e.clientY - r.top; wind.z = Math.min(.75, wind.z + .07); }, { passive: true });
 let ok = false; try { ok = start(); } catch {} if (!ok) ok = soft();
 if (ok) { root.classList.add('live'); new ResizeObserver(() => resize()).observe(hero); new IntersectionObserver(a => { seen = a[0].isIntersecting; run(); }).observe(hero); }
-gb.hidden = false; pb.hidden = !draw; show(); run();
+for (const b of gbs) b.hidden = false; pb.hidden = !draw; show(); run();
 }
