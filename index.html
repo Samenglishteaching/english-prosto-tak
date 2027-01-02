@@ -28,10 +28,11 @@
 </div></header>
 <nav class="tabbar noprint" aria-label="Быстрое меню"><a href="index.html" aria-current=true><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11.500 12 4l9 7.500M6 10v9.500h12V10M10 19.500v-5h4v5"/></svg><span>Главная</span></a><a href="index.html#grades"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h7v14H4zM13 5h7v14h-7zM7 9h1M16 9h1"/></svg><span>Классы</span></a><a href="skazka/3-1.html"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7c-2-2-5-2-8-2v13c3 0 6 0 8 2 2-2 5-2 8-2V5c-3 0-6 0-8 2ZM12 7v13"/></svg><span>Сказка</span></a><a href="pesni/3-klass.html"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V6l10-2v12M9 18a2.500 2.500 0 1 1-5 0 2.500 2.500 0 0 1 5 0ZM19 16a2.500 2.500 0 1 1-5 0 2.500 2.500 0 0 1 5 0Z"/></svg><span>Песни</span></a><a href="index.html#vzroslym"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 11a3.500 3.500 0 1 0 0-7 3.500 3.500 0 0 0 0 7ZM5 20c0-4 3-6 7-6s7 2 7 6"/></svg><span>Взрослым</span></a></nav>
 <main id="main">
+
 <section class="flag" id="top">
   <canvas id="znamya" aria-hidden="true"></canvas>
-  <div class="s1"><h1>Английский <span>просто&nbsp;так</span></h1></div>
-  <div class="s2"><p>Бесплатно для школьников всей России. Без рекламы и регистрации.</p>
+  <div class="s1"><h1>Английский <span>просто&nbsp;так</span></h1><p class="kara" aria-hidden="true"></p></div>
+  <div class="s2"><p class="kara" aria-hidden="true"></p><p>Бесплатно для школьников всей России. Без рекламы и регистрации.</p>
     <div class="doors"><a class="door kid" href="#grades"><b>Учиться сейчас</b><span>детям, 3–9 классы</span></a><a class="door" href="#contact"><b>Записать ребёнка</b><span>взрослым, 3–6 классы</span></a></div></div>
   <div class="s3"><a class="vow" href="#rule">На уроке рядом с ребёнком всегда есть взрослый</a>
     <div class="tools"><button class="tool" id="gimn" type="button" hidden><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7Z"/></svg><span>Включить гимн</span></button><button class="tool" id="film-play" type="button" hidden><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14M16 5v14"/></svg><span>Остановить флаг</span></button></div></div>
@@ -107,6 +108,7 @@
     <blockquote><p>Нам силу даёт наша верность Отчизне.</p><p>Так было, так есть и так будет всегда!</p><cite>Государственный гимн Российской Федерации, слова Сергея Михалкова</cite></blockquote>
     <p class="enl"><b lang="en">Our loyalty to our Motherland gives us strength. So it was, so it is, and so it will always be!</b> Перевод для урока английского</p>
     <button class="btn" id="gimn2" type="button" hidden><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7Z"/></svg><span>Включить гимн</span></button>
+    <details class="slova"><summary>Все слова гимна</summary><div id="slova"><p><span>Россия — священная наша держава,</span><span>Россия — любимая наша страна.</span><span>Могучая воля, великая слава —</span><span>Твоё достоянье на все времена!</span></p><p><span>Славься, Отечество наше свободное,</span><span>Братских народов союз вековой,</span><span>Предками данная мудрость народная!</span><span>Славься, страна! Мы гордимся тобой!</span></p><p><span>От южных морей до полярного края</span><span>Раскинулись наши леса и поля.</span><span>Одна ты на свете! Одна ты такая —</span><span>Хранимая Богом родная земля!</span></p><p><span>Славься, Отечество наше свободное,</span><span>Братских народов союз вековой,</span><span>Предками данная мудрость народная!</span><span>Славься, страна! Мы гордимся тобой!</span></p><p><span>Широкий простор для мечты и для жизни</span><span>Грядущие нам открывают года.</span><span>Нам силу даёт наша верность Отчизне.</span><span>Так было, так есть и так будет всегда!</span></p><p><span>Славься, Отечество наше свободное,</span><span>Братских народов союз вековой,</span><span>Предками данная мудрость народная!</span><span>Славься, страна! Мы гордимся тобой!</span></p></div></details>
   </div>
   <picture><source media="(prefers-reduced-motion: reduce)" srcset="video/flag-silk.jpg"><img id="silk" src="video/flag-silk.webp" width="480" height="480" loading="lazy" alt="Шёлковый флаг России на ветру"></picture>
 </section>

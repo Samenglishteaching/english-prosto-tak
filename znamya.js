@@ -115,11 +115,24 @@ const show = () => { pb.querySelector('span').textContent = on ? 'Останов
 const still = () => { silk.parentElement.querySelector('source')?.remove(); silk.src = on ? 'video/flag-silk.webp' : 'video/flag-silk.jpg'; };
 pb.addEventListener('click', () => { on = !on; show(); still(); run(); });
 calm.addEventListener('change', () => { on = !calm.matches; show(); run(); });
-const a = new Audio(); a.preload = 'none'; a.src = 'video/gimn.mp3';
+const a = new Audio(); a.preload = 'none'; a.src = 'video/gimn-hor.mp3';
+// Слова гимна на белой и синей полосах: [начало, конец] каждой строки в секундах
+const TIME = [[3, 9.3], [9.5, 15.6], [15.8, 22.5], [22.6, 29.4], [29.8, 42.6], [42.9, 49.5], [49.7, 63], [63.1, 69.4], [69.7, 76.3], [76.4, 82.9], [83, 89.8], [89.9, 96.8], [96.9, 110.1], [110.2, 117], [117.1, 130.6], [130.9, 137.2], [137.4, 143.9], [144, 150.5], [150.7, 157.4], [157.6, 164.5], [164.7, 177.8], [178, 185], [185.2, 198.8], [198.9, 209.6]];
+const rows = [...document.querySelectorAll('#slova span')], kara = [...document.querySelectorAll('.kara')]; let pair = -1, lit = null;
+const words = () => {
+  if (a.paused) return;
+  const t = a.currentTime; let i = TIME.findIndex(x => t < x[1] + .1); if (i < 0) i = TIME.length - 1;
+  if (pair !== i >> 1) { pair = i >> 1; kara.forEach((k, n) => { const s = document.createElement('span'); s.textContent = rows[pair * 2 + n].textContent; const w = document.createElement('div'); w.append(s); k.replaceChildren(w); }); }
+  kara.forEach((k, n) => { const [b, e] = TIME[pair * 2 + n]; k.querySelector('span').style.setProperty('--p', Math.max(-4, Math.min(100, (t - b) / (e - b) * 104 - 4)).toFixed(1) + '%'); });
+  if (lit !== rows[i]) { lit?.classList.remove('now'); lit = rows[i]; lit.classList.add('now'); }
+  requestAnimationFrame(words);
+};
+a.addEventListener('playing', () => { root.classList.add('sings'); words(); });
+for (const n of ['pause', 'ended']) a.addEventListener(n, () => { root.classList.remove('sings'); pair = -1; lit?.classList.remove('now'); lit = null; });
 const gt = t => { for (const b of gbs) b.querySelector('span').textContent = t; };
 for (const n of ['play', 'pause', 'ended']) a.addEventListener(n, () => gt(a.paused ? 'Включить гимн' : 'Выключить гимн'));
 a.addEventListener('error', () => gt('Гимн не загрузился'));
-for (const b of gbs) b.addEventListener('click', () => { if (a.paused) a.play().catch(() => {}); else { a.pause(); a.currentTime = 0; } });
+for (const b of gbs) b.addEventListener('click', () => { if (a.paused) { a.play().catch(() => {}); if (b !== gb) hero.scrollIntoView({ behavior: calm.matches ? 'auto' : 'smooth' }); } else { a.pause(); a.currentTime = 0; } });
 hero.addEventListener('pointermove', e => { const r = cv.getBoundingClientRect(); wind.x = e.clientX - r.left; wind.y = e.clientY - r.top; wind.z = Math.min(.75, wind.z + .07); }, { passive: true });
 let ok = false; try { ok = start(); } catch {} if (!ok) ok = soft();
 if (ok) { root.classList.add('live'); new ResizeObserver(() => resize()).observe(hero); new IntersectionObserver(a => { seen = a[0].isIntersecting; run(); }).observe(hero); }

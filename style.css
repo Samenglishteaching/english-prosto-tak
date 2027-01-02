@@ -107,6 +107,25 @@ h2{letter-spacing:-.01em}
 @keyframes bx{to{background-position-x:120%}}@keyframes by{to{background-position-y:133.333%}}
 .still .bear{animation-play-state:paused}
 
+/* слова гимна поверх флага, пока поёт хор */
+.kara{display:none}.sings .s1 h1,.sings .s2>:not(.kara){visibility:hidden}.s1,.s2{position:relative}
+.sings .flag .kara{display:flex;align-items:center;position:absolute;inset:0;padding:0 max(5vw,16px,calc(50vw - 620px));margin:0;max-width:none;font:700 clamp(23px,3.25vw,47px)/1.16 Unbounded,sans-serif;letter-spacing:-.02em;text-wrap:balance}
+.kara span{--p:0%;color:transparent;background:linear-gradient(90deg,var(--on) var(--p),var(--off) calc(var(--p) + 4%));-webkit-background-clip:text;background-clip:text;-webkit-box-decoration-break:slice;box-decoration-break:slice}
+.s1 .kara{--on:#d92d20;--off:#14245c}.s2 .kara{--on:#ffd23f;--off:#fff}
+.slova{margin-top:22px}.slova summary{cursor:pointer;font-weight:700;font-size:18px;min-height:44px;display:flex;align-items:center}.slova summary::before{content:"+";margin-right:10px;font-size:26px;line-height:1}.slova[open] summary::before{content:"−"}
+#slova{columns:2;column-gap:32px;margin-top:8px}#slova p{break-inside:avoid;margin:0 0 16px;font-size:16px;line-height:1.45}#slova span{display:block}#slova .now{font-weight:700;color:var(--red)}
+
+/* праздник вверху страницы */
+.fest[hidden]{display:none}.dom .fest{padding:0;margin:0}
+.scene7{position:relative;overflow:hidden;background:#cfe3f5}.scene7 picture::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#ffffffe0,#ffffffb8 30%,#fff0 50%)}.scene7 img{display:block;width:100%;height:clamp(440px,52vw,690px);object-fit:cover;object-position:70% 62%}
+#sneg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.wish{position:absolute;left:max(5vw,16px,calc(50vw - 620px));top:0;bottom:0;width:min(37%,500px);display:flex;flex-direction:column;justify-content:center}
+.wish h2{font-size:clamp(34px,4.3vw,62px);line-height:1.05;margin:0 0 16px;color:var(--red)}.wish p{font-size:clamp(18px,1.6vw,22px);font-weight:600;margin:0 0 24px}.wish .tool{background:#fff}.wish .tool:hover{background:var(--ink)}
+.fest2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);padding:clamp(32px,4vw,60px) max(5vw,16px,calc(50vw - 620px)) clamp(44px,5vw,76px)}
+.fest2 h3{font-size:clamp(22px,2.4vw,31px);margin-bottom:14px}.fest2 p{font-size:18px;margin:0 0 12px}.fest2 .small{font-size:16px;margin:16px 0 0}
+.say{list-style:none;margin:0;padding:0;display:grid;gap:12px}.say li{display:flex;gap:16px;align-items:center}.say p{margin:0}.say b{display:block;font-size:clamp(19px,1.7vw,23px);line-height:1.3}
+.say button{flex:none;width:56px;height:56px;border:0;border-radius:50%;background:var(--red);color:#fff;display:grid;place-items:center;cursor:pointer}.say button:hover{background:var(--blue)}.say .now{background:var(--blue)}
+
 /* дети */
 .dom section{padding-top:clamp(44px,5.4vw,80px);padding-bottom:clamp(44px,5.4vw,80px)}.dom .flag{padding:0}
 .dom .pickme{padding-top:20px}
@@ -164,6 +183,8 @@ blockquote{margin:0;font:600 clamp(18px,1.9vw,23px)/1.4 "Golos Text",sans-serif;
   .flag h1{font-size:clamp(33px,10.4vw,64px)}.flag h1 span{display:block}
   .doors{gap:10px}.door{flex:1 1 200px;padding:8px 18px 9px;box-shadow:0 4px 0 #0a1a4a66}.s2 p{font-size:17px;line-height:1.35}
   .bear{width:min(37vw,176px);right:0;bottom:-34px}.s3 .vow{max-width:62vw}.s3 .tools{max-width:60vw}
+  .scene7 picture::after{display:none}.scene7 img{height:auto;aspect-ratio:1/1;object-position:50% 50%}#sneg{height:100vw}.wish{position:static;width:auto;padding:22px 16px 4px;background:#fff}.scene7{background:#fff}.fest2{grid-template-columns:minmax(0,1fr)}
+  #slova{columns:1}
   .tiles7{display:flex;flex-wrap:wrap;gap:10px}.tiles7 a{flex:1 1 calc(25% - 10px);padding:14px 4px 12px;border-radius:20px}.tiles7 span{font-size:16px}
   .bento{grid-template-columns:minmax(0,1fr);gap:14px}.story,.all42{grid-row:auto;grid-column:auto}.bx{min-height:0;border-radius:24px}.all42{gap:18px}.huge{font-size:76px}
   .word{transform:none;margin:0;padding:0;text-align:left;white-space:normal}.frame{margin:0 -16px;border-radius:0}
